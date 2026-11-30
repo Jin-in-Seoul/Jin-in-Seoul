@@ -276,6 +276,6 @@ Revision is undertaken to correct mistranslations, omissions, distortions of mea
 
 - [전운치전 — The Tale of Jeon Unchi](JEON-UNCHI-TRANSLATION-GUIDE.md)
 - [토끼전 — The Tale of Master Rabbit](MASTER-RABBIT-TRANSLATION-GUIDE.md)
-- 양반전 — The Tale of the Yangban (`YANGBAN-TRANSLATION-GUIDE.md`, 작성 예정)
+- [양반전 — The Tale of the Yangban](YANGBAN-TRANSLATION-GUIDE.md)
 
 새 작품의 번역 기준은 별도의 작품별 가이드에 둔다. 공통 용어는 이 문서에서 관리하며, 동일한 개념에는 기존 확정어를 적용한다. 동일한 한국어 어휘라도 뜻과 문맥이 다르면 구별한다. 영어판을 프랑스어판 또는 일본어판의 기준 원문으로 삼지 않는다.
