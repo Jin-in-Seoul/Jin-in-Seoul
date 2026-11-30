@@ -113,7 +113,7 @@ Master Rabbit은 작품 제목과 토끼에 대한 호칭에 사용하며, 일�
 | 조총 | matchlock gun |
 | 두루마기 | outer robe |
 | 감투 | official’s cap |
-| 청심환 | Cheongsimhwan |
+| 청심환 | cheongsimhwan |
 | 우황 | ox bezoar |
 | 쪽박 | small gourd bowl |
 | 함박 | large wooden bowl |
