@@ -4,9 +4,7 @@ Park Ji-won (1737–1805)
 
 > *The Tale of the Yangban* is a short story by Park Ji-won, a writer of the late Choson Dynasty. Through the story of a poor yangban and a wealthy man who wishes to buy his social status, the work satirises the social class system of Choson and the hypocrisy and privileges of the yangban.
 
-Yangban is a respectful term for families belonging to the scholarly class, the hereditary elite of Choson society.
-
-There lived a yangban in the county of Jeongseon. He was a man of gentle character who loved reading, and whenever a new county magistrate took office, the magistrate would personally visit his home to pay his respects. Being poor, the yangban borrowed grain from the local government every year. After several years, his debt amounted to a thousand seok of grain, roughly enough to feed a family of five for eighty years. While travelling through the counties under his authority, the provincial governor examined the records of grain loans and repayments and became furious. “What sort of yangban is this, that he has even caused a shortage of grain for the army?”
+Yangban is a respectful term for families belonging to the scholarly class, the hereditary elite of Choson society. There lived a yangban in the county of Jeongseon. He was a man of gentle character who loved reading, and whenever a new county magistrate took office, the magistrate would personally visit his home to pay his respects. Being poor, the yangban borrowed grain from the local government every year. After several years, his debt amounted to a thousand seok of grain, roughly enough to feed a family of five for eighty years. While travelling through the counties under his authority, the provincial governor examined the records of grain loans and repayments and became furious. “What sort of yangban is this, that he has even caused a shortage of grain for the army?”
 
 The provincial governor ordered the yangban to be imprisoned. The county magistrate felt sorry for him, knowing that he was poor and had no means of repaying his debt. He could not bring himself to imprison him, yet there was nothing else he could do. The yangban wept day and night, not knowing what to do. His wife scolded him. “You have loved reading all your life, yet it has been of no use in repaying the grain you borrowed from the government. Tut, tut! A yangban indeed! A yangban is not worth a penny.”
 
@@ -22,9 +20,7 @@ The magistrate returned to his office and summoned all the members of scholarly 
 
 ---
 
-A day in the ninth lunar month of 1745, the tenth year of the Qianlong Emperor's reign in China.
-
-This document records the sale of yangban status, made out of necessity in order to repay grain borrowed from the local government. The price is one thousand seok of grain.
+A day in the ninth lunar month of 1745, the tenth year of the Qianlong Emperor's reign in China. This document records the sale of yangban status, made out of necessity in order to repay grain borrowed from the local government. The price is one thousand seok of grain.
 
 There are several names by which a yangban is known. A man who reads books is called a scholar, a man who serves the state is called an official, and a man of virtue is called a gentleman. At the royal court, military officials stand in a row to the west and civil officials in a row to the east. The name yangban, meaning the two ranks, refers to these two groups. You may choose whichever you wish to follow. You must abandon all lowly occupations, follow the example of the ancients and cultivate lofty aspirations.
 
