@@ -12,7 +12,7 @@
 
 나는 가끔 남한과 북한의 사회체제를 비교하면서 이상하다는 생각을 한다. 같은 언어를 쓰고 같은 역사를 공유하는 사람들이 어떻게 이토록 극단적으로 다른 두 사회체제를 만들어낼 수 있었을까. 한쪽은 자유와 민주주의를 국가의 기본 이념으로 채택하였고, 다른 한쪽은 권력을 3대에 걸쳐 세습하는 독재국가가 되었다.
 
-나는 그 뿌리를 불과 백여 년 전까지 한반도에서 유지되었던 노예제도에서 찾아야 하는 것이 아닐까 생각한다. 천 년, 어쩌면 그보다 더 오랜 세월 동안 같은 민족의 인간을 소유하고 지배하는 사회제도가 유지되었다. 법률에서 노예제도를 폐지하는 것과 오랜 세월에 걸쳐 형성된 사회적 관습과 사고방식에서 벗어나는 것은 전혀 다른 문제이다. 지배와 복종의 질서가 사회의 DNA처럼 남아 있는 것은 아닐까.
+나는 그 뿌리를 불과 백여 년 전까지 한반도에서 유지되었던 노예제도에서 찾아야 하는 것이 아닐까 생각한다. 천 년, 어쩌면 그보다 더 오랜 세월 동안 같은 민족의 인간을 소유하고 지배하는 사회제도가 유지되었다. 법률에서 노예제도를 폐지하는 것과 오랜 세월에 걸쳐 형성된 사회적 관습과 사고방식에서 벗어나는 것은 전혀 다른 문제이다. 지배와 복종의 질서가 우리 사회의 의식 속에 깊이 각인되어 있는 것은 아닐까. 거의 매일 언론과 인터넷을 뜨겁게 달구는 수많은 갑질의 사례를 접할 때마다 나는 가슴이 답답해진다. 박지원이 묘사한 양반들의 행태와 무엇이 그리 다른가.
 
 북한의 사회체제를 보면 조선의 노비제도보다도 끔찍한 형태의 인간에 대한 지배가 국가 전체에 걸쳐 제도화되어 있다는 생각이 든다. 유럽의 입헌군주국에서는 왕위를 세습하더라도 왕이 국가를 통치하지는 않는다. 북한에서는 김씨 일가와 그 권력에 기생하는 지배계층이 국가를 자신들의 사유물처럼 다룬다. 한 집안이 국가의 통치권을 3대에 걸쳐 세습하고 있다는 사실은 오늘날에도 믿기 어려운 일이다.
 
@@ -52,7 +52,7 @@ In Gwanghwamun, in central Seoul, stands a statue of King Sejong the Great. When
 
 I sometimes find myself puzzled when I compare the social systems of South and North Korea. How could people who speak the same language and share the same history have created two such radically different societies? One adopted freedom and democracy as its founding principles, while the other became a dictatorship in which political power has been passed down through three generations of a single family.
 
-I sometimes wonder whether the roots of this phenomenon should be sought in the system of slavery that survived on the Korean peninsula until little more than a century ago. For a thousand years, perhaps even longer, there existed a social system in which people owned and ruled over members of their own nation. Abolishing slavery by law and freeing a society from the customs and ways of thinking formed over such a long period are two entirely different matters. Could the old order of domination and submission have survived as something akin to the DNA of society itself?
+I sometimes wonder whether the roots of this phenomenon should be sought in the system of slavery that survived on the Korean peninsula until little more than a century ago. For a thousand years, perhaps even longer, there existed a social system in which people owned and ruled over members of their own nation. Abolishing slavery by law and freeing a society from the customs and ways of thinking formed over such a long period are two entirely different matters. Could the order of domination and submission be deeply imprinted on the consciousness of our society? Whenever I encounter the countless cases of abuse of power that stir up the media and the internet almost every day, I feel a sense of anguish. How different are they from the conduct of the yangban portrayed by Park Ji-won?
 
 When I look at North Korea, I find myself thinking that a form of human domination even more dreadful than the slavery of Choson has been institutionalised throughout the country. In European constitutional monarchies, the throne may be hereditary, but the monarch does not govern the country. In North Korea, the Kim family and the ruling class that feeds off its power treat the country as their private property. Even today, I find it difficult to believe that the power to govern an entire country has been passed down through three generations of a single family.
 
