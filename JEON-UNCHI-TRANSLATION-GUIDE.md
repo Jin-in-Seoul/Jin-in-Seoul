@@ -64,7 +64,7 @@
 옛이야기의 서두는 제목의 *The Tale of*만으로도 열 수 있다. 본문을 인위적인 고어로 꾸미지 않는다.
 
 첫 문장 예시(지명 미확정):
-*Towards the end of the Goryeo dynasty, there lived a renowned scholar in Namseobu. His surname was Jeon, his given name was Suk, and he was known as Master Unhwa.*
+*Towards the end of the Koryo dynasty, there lived a renowned scholar in Namseobu. His surname was Jeon, his given name was Suk, and he was known as Master Unhwa.*
 
 낭자가 등장하는 대화에서는 *May I ask where you live?*처럼 질문 자체의 정중함으로 호칭을 전달할 수 있다. 이 예시는 호칭 처리의 사례이며 전체 원문 대사의 생략을 허용하는 것은 아니다.
 
