@@ -24,7 +24,7 @@ Vocabulary and sentence structures accessible to modern readers are used while p
 
 **6. Reading Without Annotations**
 
-Difficult archaic expressions, official titles, and religious terms are rendered in accessible language so that the text can be read without separate annotations or footnotes. Terms intelligible from context are retained, with their meanings conveyed naturally upon first appearance where necessary. Historical official titles and distinctive names must not disappear through paraphrase; the name is retained and its meaning conveyed naturally at first appearance when needed.
+Difficult archaic expressions, official titles, and religious terms are rendered in accessible language so that the text can be read without separate annotations or footnotes. Terms intelligible from context are retained, with their meanings conveyed naturally upon first appearance where necessary. Where necessary, historically grounded explanations of institutions, customs and measurements may be integrated naturally into the text to convey the meaning and literary effect of the original, without adding events or independent interpretations. Historical official titles and distinctive names must not disappear through paraphrase; the name is retained and its meaning conveyed naturally at first appearance when needed.
 
 **7. Chapters and Paragraphs**
 
@@ -84,7 +84,7 @@ Revision is undertaken to correct mistranslations, omissions, distortions of mea
 
 **6. 주석 없는 독서**
 
-별도의 주석이나 각주 없이 본문을 읽을 수 있도록 어려운 고어와 관직명, 종교적 용어 등을 적절히 풀어 쓴다. 문맥으로 이해할 수 있는 명칭은 보존하며, 필요한 경우 처음 등장하는 문장에서 그 뜻을 자연스럽게 밝힌다. 역사적 관직명과 고유 명칭을 풀어 쓰는 과정에서 명칭 자체가 사라지지 않도록 하며, 필요한 경우 명칭과 의미를 함께 전달한다.
+별도의 주석이나 각주 없이 본문을 읽을 수 있도록 어려운 고어와 관직명, 종교적 용어 등을 적절히 풀어 쓴다. 문맥으로 이해할 수 있는 명칭은 보존하며, 필요한 경우 처음 등장하는 문장에서 그 뜻을 자연스럽게 밝힌다. 제도, 관습, 도량형의 실제 의미가 작품 이해에 필요한 경우 역사적 근거를 검토하여 본문 안에서 자연스럽게 설명할 수 있다. 원문에 없는 사건이나 번역자의 독자적인 해석은 추가하지 않는다. 역사적 관직명과 고유 명칭을 풀어 쓰는 과정에서 명칭 자체가 사라지지 않도록 하며, 필요한 경우 명칭과 의미를 함께 전달한다.
 
 **7. 장과 문단의 구성**
 
@@ -141,10 +141,10 @@ Revision is undertaken to correct mistranslations, omissions, distortions of mea
 동양의 비유, 과장, 종교적 세계관, 효·충·정절 등의 가치관을 보존한다. 원문이 특정하지 않은 색채, 질감, 심리 등을 추가하지 않는다. 현대 윤리에 맞춘 순화나 서구 문화로의 대체를 하지 않는다.
 
 **7. 단위와 형식**  
-전통 단위는 임의로 서양식 단위로 환산하지 않는다. 확정 한국어판의 번호, 제목, 문단, 사건 순서, 의도적 모호성과 원전의 불일치를 유지한다. 별도의 주석 없이 읽을 수 있게 문맥을 활용한다.
+전통 단위는 임의로 서양식 단위로 환산하지 않는다. 원문의 의미와 문학적 효과를 이해하는 데 실제 규모나 시간대가 중요한 경우에는 역사적 근거를 검토하고 승인받아 현대 단위로 환산하거나 원래 단위와 함께 설명할 수 있다. 추정치는 근사 표현을 사용하며, 환산 근거와 적용 범위는 작품별 가이드에 기록한다. 기존 확정 번역에 소급 적용하지 않는다. 확정 한국어판의 번호, 제목, 문단, 사건 순서, 의도적 모호성과 원전의 불일치를 유지한다. 별도의 주석 없이 읽을 수 있게 문맥을 활용한다.
 
 **8. 영어 표기와 표현**  
-영국식 철자법을 기본으로 한다. 한국 성씨는 관용적 로마자 표기를 허용하며 작품 안에서 일관성을 유지한다. 원문에 없는 강조어와 수식어를 추가하지 않는다. 생(生), 형(兄) 등의 호칭은 신분과 인간관계를 고려하여 전달한다. 정식 관청 명칭은 대문자로 표기한다.
+영국식 철자법을 기본으로 한다. 한국 성씨는 관용적 로마자 표기를 허용하며 작품 안에서 일관성을 유지한다. 로마자 표기에 발음 구별용 특수 기호를 사용하지 않는다. 조선은 Choson, 고려는 Koryo로 표기한다. 원문에 없는 강조어와 수식어를 추가하지 않는다. 생(生), 형(兄) 등의 호칭은 신분과 인간관계를 고려하여 전달한다. 정식 관청 명칭은 대문자로 표기한다.
 
 **9. 도술과 전통적 개념**  
 외형의 변화, 신체의 분리, 그림과 현실 사이의 이동을 구별한다. 오행 등 전통적 색채의 문화적 의미를 문맥에 따라 보존한다. 결말의 문학적 여운을 강화하려고 원문을 각색하지 않는다.
@@ -165,6 +165,18 @@ Revision is undertaken to correct mistranslations, omissions, distortions of mea
 | 신, 소신 | I / your servant | 임금에 대한 신하의 자칭. 문맥에 따라 겸양을 표현한다. |
 | 신하 | court official / minister / subject | 관직과 군신 관계에 따라 구별. |
 | 선비 | scholar | 학문을 닦는 인물. 현대 학자나 서양 성직자로 바꾸지 않는다. |
+| 양반 | yangban | 세습적 신분. 필요하면 처음 등장할 때 설명한다. |
+| 군자 | gentleman | 유교적 덕을 갖춘 인물이라는 문맥을 고려한다. |
+| 평민 | commoner | 신분 구분에 사용한다. |
+| 노비 | slave | 소유·세습되는 노비 신분을 뜻하는 경우. |
+| 여종 | female slave | 노비 신분이 확인되는 문맥. |
+| 문관 | civil official | |
+| 무관 | military official | |
+| 벼슬 | official post | |
+| 관아 | local government / government office | 기관과 장소를 구별한다. |
+| 관아의 심부름꾼 | government office attendant | |
+| 군수 | county magistrate | |
+| 관찰사 | provincial governor | |
 | 처사 | retired scholar / scholar living in seclusion | 벼슬에 나아가지 않고 물러나 사는 선비. 실제 은퇴 여부 확인. |
 | 선생, 스승 | Master / teacher | 호칭과 서술을 구별. |
 | 사또, 수령 | magistrate | 지방관. 상급 지방관과 구별. |
@@ -227,6 +239,13 @@ Revision is undertaken to correct mistranslations, omissions, distortions of mea
 | 장옷 | jangot cloak | 전통 복식. |
 | 족두리 | jokduri headdress | 전통 머리 장식. |
 | 일산 | ceremonial parasol | 의례용 양산. |
+| 전립 | jeollip, a felt hat | 첫 등장 시 설명한다. |
+| 상투 | topknot | |
+| 버선 | traditional cloth socks | |
+| 무당 | shaman | |
+| 화로 | brazier | |
+| 성리학 | Neo-Confucianism | |
+| 실학 | Practical Learning | |
 | 창고지기 | treasury keeper | 재정 창고 문맥에서 사용. |
 | 쇠뇌 | crossbow | |
 | 사경 | the fourth watch | 전통 야간 시간 구분. |
@@ -257,5 +276,6 @@ Revision is undertaken to correct mistranslations, omissions, distortions of mea
 
 - [전운치전 — The Tale of Jeon Unchi](JEON-UNCHI-TRANSLATION-GUIDE.md)
 - [토끼전 — The Tale of Master Rabbit](MASTER-RABBIT-TRANSLATION-GUIDE.md)
+- 양반전 — The Tale of the Yangban (`YANGBAN-TRANSLATION-GUIDE.md`, 작성 예정)
 
 새 작품의 번역 기준은 별도의 작품별 가이드에 둔다. 공통 용어는 이 문서에서 관리하며, 동일한 개념에는 기존 확정어를 적용한다. 동일한 한국어 어휘라도 뜻과 문맥이 다르면 구별한다. 영어판을 프랑스어판 또는 일본어판의 기준 원문으로 삼지 않는다.
