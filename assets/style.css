@@ -593,8 +593,9 @@ main.shell:has(.children-prose) > h1 {
   .topbar-links {
     width: 100%;
     justify-content: flex-end;
-    flex-wrap: wrap;
-    gap: 4px 7px;
+    flex-wrap: nowrap;
+    gap: 4px;
+    font-size: 12px;
   }
   .topbar-links .domain-link { white-space: nowrap; }
   .header-bottom-link {
@@ -602,7 +603,7 @@ main.shell:has(.children-prose) > h1 {
     width: 44px;
     height: 44px;
     padding: 6px;
-    margin-right: 10px;
+    margin-right: 0;
     justify-content: center;
     flex-shrink: 0;
   }
