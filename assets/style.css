@@ -589,7 +589,14 @@ main.shell:has(.children-prose) > h1 {
 
 /* Mobile header shortcut: comfortable touch target and right inset. */
 @media (max-width: 620px) {
-  .topbar-links { gap: 7px; }
+  .topbar-home { flex: 0 0 100%; }
+  .topbar-links {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 4px 7px;
+  }
+  .topbar-links .domain-link { white-space: nowrap; }
   .header-bottom-link {
     box-sizing: border-box;
     width: 44px;
