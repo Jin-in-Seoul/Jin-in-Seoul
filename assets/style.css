@@ -587,15 +587,16 @@ main.shell:has(.children-prose) > h1 {
 .children-work-kicker a { color: inherit; text-decoration: none; }
 .children-work-kicker a:hover { text-decoration: underline; }
 
-/* Mobile header shortcut: comfortable touch target and right inset. */
+/* Mobile header: fluid navigation with a right-aligned wrap fallback. */
 @media (max-width: 620px) {
-  .topbar-home { flex: 0 0 100%; }
+  .topbar-home { flex: 0 0 100%; min-width: 0; }
   .topbar-links {
     width: 100%;
+    min-width: 0;
     justify-content: flex-end;
-    flex-wrap: nowrap;
-    gap: 4px;
-    font-size: 12px;
+    flex-wrap: wrap;
+    gap: 4px clamp(3px, 1vw, 8px);
+    font-size: clamp(0.75rem, 3.2vw, 0.875rem);
   }
   .topbar-links .domain-link { white-space: nowrap; }
   .header-bottom-link {
