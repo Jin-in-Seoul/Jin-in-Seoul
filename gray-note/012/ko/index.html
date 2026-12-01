@@ -47,6 +47,28 @@ lang: ko
 }
   </script>
   <link rel="stylesheet" href="/assets/style.css?v=059">
+  <style>
+    .premodern-edition-note {
+      box-sizing: border-box;
+      max-width: 700px;
+      margin: 24px 0 12px;
+      padding: 18px 20px;
+      border: 3px double #d8d8d8;
+      background: #fff;
+      color: #444;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+    .premodern-edition-note p {
+      font-size: inherit;
+      line-height: inherit;
+      margin: 0 0 1em;
+    }
+    .premodern-edition-note p:last-child { margin-bottom: 0; }
+    @media (max-width: 620px) {
+      .premodern-edition-note { font-size: 14px; padding: 14px 16px; }
+    }
+  </style>
 </head>
 <body>
   <main class="shell">
@@ -58,8 +80,8 @@ lang: ko
       <h1 class="gray-note-post-title">조용한 아침의 나라</h1>
       <p class="gray-note-context" style="margin:0 0 12px;font-size:15px;line-height:1.6;color:var(--muted);">— 『양반전』에 대하여</p>
       <p class="gray-note-date">2026. 12. 1.</p>
-      <aside aria-label="게시 안내" style="box-sizing:border-box;max-width:700px;margin:20px 0 0;padding:12px 16px;border:1px solid var(--line);font-size:14px;line-height:1.65;color:var(--muted);">
-        이 글은 Jin-in-Seoul의 한국의 옛소설 섹션에 수록된 『양반전』의 해설이다. 글의 분량과 독립적인 에세이로서의 성격을 고려하여 Gray Note에도 별도로 게시한다.
+      <aside class="premodern-edition-note" aria-label="게시 안내">
+        <p>이 글은 Jin-in-Seoul의 한국의 옛소설 섹션에 수록된 『양반전』의 해설이다. 글의 분량과 독립적인 에세이로서의 성격을 고려하여 Gray Note에도 별도로 게시한다.</p>
       </aside>
       <div class="prose gray-note-prose">
 <p>『양반전』은 조선 후기의 문인 박지원이 쓴 짧은 소설이다. 가난한 양반이 관아에서 빌린 곡식을 갚지 못하자 마을의 부자가 그 빚을 대신 갚고 양반 신분을 사들이려 한다는 이야기이다. 이 짧은 소설을 이해하기 위해서는 조선이라는 나라의 사회제도를 살펴볼 필요가 있다.</p>
@@ -105,7 +127,6 @@ lang: ko
         <p>두 번째 매매 문서를 반쯤 듣던 부자는 군수에게 자신을 도둑으로 만들 셈이냐고 묻는다. 그리고 양반이 되기를 포기한다. 조선의 가장 뛰어난 철학자들이 평생에 걸쳐 인간의 본성과 도덕을 탐구하고 수백 권의 책을 남겼는데, 박지원의 소설 속에서 이름조차 없는 한 평민은 매매 문서를 반쯤 듣는 것만으로 양반의 특권이 무엇인지를 알아차렸다.</p>
 
         <p>수백 권의 철학책을 읽거나 쓰지 않고도 알아차릴 수 있는 일이었다.</p>
-      <p><a href="/tales-from-premodern-korea/yangban/ko/">양반전</a></p>
       </div>
     </article>
     {% include footer.html %}
