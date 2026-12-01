@@ -47,6 +47,28 @@ lang: en
 }
   </script>
   <link rel="stylesheet" href="/assets/style.css?v=059">
+  <style>
+    .premodern-edition-note {
+      box-sizing: border-box;
+      max-width: 700px;
+      margin: 24px 0 12px;
+      padding: 18px 20px;
+      border: 3px double #d8d8d8;
+      background: #fff;
+      color: #444;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+    .premodern-edition-note p {
+      font-size: inherit;
+      line-height: inherit;
+      margin: 0 0 1em;
+    }
+    .premodern-edition-note p:last-child { margin-bottom: 0; }
+    @media (max-width: 620px) {
+      .premodern-edition-note { font-size: 14px; padding: 14px 16px; }
+    }
+  </style>
 </head>
 <body>
   <main class="shell">
@@ -58,8 +80,8 @@ lang: en
       <h1 class="gray-note-post-title">The Land of the Morning Calm</h1>
       <p class="gray-note-context" style="margin:0 0 12px;font-size:15px;line-height:1.6;color:var(--muted);">— A Note on <em>The Tale of the Yangban</em></p>
       <p class="gray-note-date">December 1, 2026</p>
-      <aside aria-label="Publication note" style="box-sizing:border-box;max-width:700px;margin:20px 0 0;padding:12px 16px;border:1px solid var(--line);font-size:14px;line-height:1.65;color:var(--muted);">
-        This essay originally appears as a note accompanying <em>The Tale of the Yangban</em> in the Tales from Premodern Korea section of Jin-in-Seoul. Given its length and its character as a standalone essay, it is also published separately here in Gray Note.
+      <aside class="premodern-edition-note" aria-label="Publication note">
+        <p>This essay originally appears as a note accompanying <em>The Tale of the Yangban</em> in the Tales from Premodern Korea section of Jin-in-Seoul. Given its length and its character as a standalone essay, it is also published separately here in Gray Note.</p>
       </aside>
       <div class="prose gray-note-prose">
 <p><em>The Tale of the Yangban</em> is a short story by Park Ji-won, a writer of the late Choson Dynasty. It tells the story of a poor yangban who cannot repay the grain he has borrowed from the local government, and a wealthy man in his village who offers to pay off his debt in exchange for his social status. To understand this short story, we need to examine the social system of a country called Choson.</p>
@@ -105,7 +127,6 @@ lang: en
         <p>Halfway through listening to the second document, the wealthy man asks the county magistrate whether he intends to turn him into a thief. He then gives up his wish to become a yangban. The greatest philosophers of Choson spent their entire lives studying human nature and morality and left behind hundreds of volumes of writings. Yet in Park Ji-won's story, an ordinary commoner without even a name understood the true nature of the privileges of the yangban after listening to only half of a document.</p>
 
         <p>It was something one could understand without reading or writing hundreds of books on philosophy.</p>
-      <p><a href="/tales-from-premodern-korea/yangban/en/">The Tale of the Yangban</a></p>
       </div>
     </article>
     {% include footer.html %}
