@@ -82,11 +82,12 @@ jin-in-seoul-media/
 ### 4.2 사진 및 디지털 판본
 
 - `2026-11-24-callas-a-paris/`: `01-collection.webp` (100.09 kB), `02-cd58.webp` (86.86 kB) 확인.
-- `2026-10-01-spring-to-summer-seoul/`: 서울 사진 폴더 존재 확인. 내부 파일 수와 목록, 원본 일치 여부는 미검증.
-- `a-dictionary-of-galactic-extinction/`: PDF/EPUB 10개 확인. 제1부 영어·일본어·한국어 및 제2부 영어·한국어 각 PDF/EPUB. 화면에서 파일명 일부가 잘려 있으므로 전체 이름은 실제 개체와 대조할 것.
-- `adjunct-lecturer-k-007-briefcase/`, `sweater/`: 폴더 존재만 확인. 내부 파일 목록 미검증.
+- `2026-10-01-spring-to-summer-seoul/`: JPEG 사진 12개 확인. 파일명은 아래 연결 전환 기록 참조. 원본 해시 동일성은 미검증.
+- `a-dictionary-of-galactic-extinction/`: PDF/EPUB 10개 확인. 제1부 영어·일본어·한국어 및 제2부 영어·한국어 각 PDF/EPUB. 2026년 12월 2일 12:06 KST 무렵 제공된 화면의 전체 파일명을 기존 링크와 대조하였다.
+- `adjunct-lecturer-k-007-briefcase/`: 영어·한국어 PDF/EPUB 4개 확인.
+- `sweater/`: 영어·일본어·프랑스어 PDF/EPUB 6개 확인.
 
-디지털 판본의 R2 복사는 발행 재개를 뜻하지 않는다. 2026년 11월 2일 PDF/EPUB 신규 발행 및 업데이트 중단 정책은 계속 유효하다. 기존 사진과 디지털 판본은 별도 이전 승인 전까지 GitHub의 파일과 공개 링크를 유지한다.
+디지털 판본의 R2 복사는 발행 재개를 뜻하지 않는다. 2026년 11월 2일 PDF/EPUB 신규 발행 및 업데이트 중단 정책은 계속 유효하다. 기존 사진과 디지털 판본의 GitHub 파일과 기존 직접 접근 주소는 이중 보존한다. 승인된 페이지의 참조는 R2로 전환하였다(제7절).
 
 ## 5. 실제 운영용 도메인 연결 — 미완료
 
@@ -141,7 +142,60 @@ jin-in-seoul-media/
 
 파일 경로는 실제 R2 개체 키와 정확히 일치해야 한다. 공백, 괄호 및 비ASCII 문자는 URL 인코딩에 유의한다. 신규 파일은 기존 명명 규칙을 적용하되 이전된 파일을 일괄 개명하지 않는다.
 
-기존 사진과 PDF/EPUB의 연결 전환은 음악과 별개의 작업으로 승인 및 검증한다. 다음 예정 대상은 서울 사진 에세이(2026-10-01-spring-to-summer-seoul), 마리아 칼라스 사진(2026-11-24-callas-a-paris), 은하 멸망 사전, 007 가방(adjunct-lecturer-k-007-briefcase), Sweater의 기존 전자책이다. 작가가 해당 R2 개체의 직접 URL을 추가로 제공할 예정이다. 정확한 전체 파일명·경로 및 기존 참조를 대조하고 링크만 전환하며 기존 GitHub 사진과 전자책을 삭제하지 않는다. 이미지 본문, 캡션, 배치, 전자책 내용 및 발행 중단 정책을 변경하지 않는다. 각 작업에서 메인, 목차, 상세 페이지, 다운로드 목록 및 관련 메타데이터의 직접 참조를 조사하고 필요한 부분만 수정한다. 이 대상들의 연결 전환은 아직 하지 않았다.
+### 7.1 기존 사진 및 전자책 연결 전환 — GitHub 소스 반영 기록
+
+2026년 12월 2일 작가가 다섯 R2 폴더의 전체 파일 목록을 제공하고 연결 전환을 승인했다. 기존 GitHub 파일명과 화면의 R2 파일명이 일치하는 34개 개체를 대상으로 한다. 기존 파일을 삭제하거나 재압축하지 않는다.
+
+| 공개 페이지 | 전환 대상 | 참조 수 |
+| --- | --- | ---: |
+| `gray-note/002/index.html` | 서울 사진 JPEG 12개 | 12 |
+| `gray-note/010/index.html` | 칼라스 사진 WebP 2개 및 기존 OG 이미지 참조 | 3 |
+| `downloads/index.html` | 은하 멸망 사전 10개, 007 가방 4개, Sweater 6개 | 20 |
+| 합계 | 고유 파일 34개 | 35 |
+
+공개 개발 URL 기본 주소 뒤에 버킷 최상위 폴더명과 파일명을 그대로 붙인다. 기존 다운로드 경로의 중간 part 및 language 폴더는 R2에서는 생략한다. 메인·Gray Note 목차·사이트맵 및 해당 작품 언어별 목차는 확인 결과 해당 미디어의 직접 참조가 없으므로 수정하지 않는다. 저장소 전체 코드 검색은 결과가 없어 모든 파일을 전수 조사한 것으로 간주하지 않는다.
+
+기존 파일 복구 경로와 새 R2 상대 경로의 대응:
+
+| 기존 GitHub 경로 | R2 개체 키 |
+| --- | --- |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/01-between-buildings.jpg` | `2026-10-01-spring-to-summer-seoul/01-between-buildings.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/02-crane.jpg` | `2026-10-01-spring-to-summer-seoul/02-crane.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/03-courtyard.jpg` | `2026-10-01-spring-to-summer-seoul/03-courtyard.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/04-b4-out.jpg` | `2026-10-01-spring-to-summer-seoul/04-b4-out.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/05-undercroft.jpg` | `2026-10-01-spring-to-summer-seoul/05-undercroft.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/06-escalators.jpg` | `2026-10-01-spring-to-summer-seoul/06-escalators.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/07-corridor.jpg` | `2026-10-01-spring-to-summer-seoul/07-corridor.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/08-escalator-people.jpg` | `2026-10-01-spring-to-summer-seoul/08-escalator-people.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/09-pharmacy-sky.jpg` | `2026-10-01-spring-to-summer-seoul/09-pharmacy-sky.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/10-slippers.jpg` | `2026-10-01-spring-to-summer-seoul/10-slippers.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/11-fallen-branches.jpg` | `2026-10-01-spring-to-summer-seoul/11-fallen-branches.jpg` |
+| `/assets/images/gray-note/2026-10-01-spring-to-summer-seoul/12-b1.jpg` | `2026-10-01-spring-to-summer-seoul/12-b1.jpg` |
+| `/assets/images/gray-note/2026-11-24-callas-a-paris/01-collection.webp` | `2026-11-24-callas-a-paris/01-collection.webp` |
+| `/assets/images/gray-note/2026-11-24-callas-a-paris/02-cd58.webp` | `2026-11-24-callas-a-paris/02-cd58.webp` |
+| `/assets/downloads/sweater/en/sweater-en-20260930-ver-001.pdf` | `sweater/sweater-en-20260930-ver-001.pdf` |
+| `/assets/downloads/sweater/en/sweater-en-20260930-ver-001.epub` | `sweater/sweater-en-20260930-ver-001.epub` |
+| `/assets/downloads/sweater/ja/sweater-ja-20261003-ver-001.pdf` | `sweater/sweater-ja-20261003-ver-001.pdf` |
+| `/assets/downloads/sweater/ja/sweater-ja-20261003-ver-001.epub` | `sweater/sweater-ja-20261003-ver-001.epub` |
+| `/assets/downloads/sweater/fr/le-pull-fr-20260930-ver-001.pdf` | `sweater/le-pull-fr-20260930-ver-001.pdf` |
+| `/assets/downloads/sweater/fr/le-pull-fr-20260930-ver-001.epub` | `sweater/le-pull-fr-20260930-ver-001.epub` |
+| `/assets/downloads/adjunct-lecturer-k-007-briefcase/en/adjunct-lecturer-k-007-briefcase-en-20261009-ver-001.pdf` | `adjunct-lecturer-k-007-briefcase/adjunct-lecturer-k-007-briefcase-en-20261009-ver-001.pdf` |
+| `/assets/downloads/adjunct-lecturer-k-007-briefcase/en/adjunct-lecturer-k-007-briefcase-en-20261009-ver-001.epub` | `adjunct-lecturer-k-007-briefcase/adjunct-lecturer-k-007-briefcase-en-20261009-ver-001.epub` |
+| `/assets/downloads/adjunct-lecturer-k-007-briefcase/ko/adjunct-lecturer-k-007-briefcase-ko-20261007-ver-001.pdf` | `adjunct-lecturer-k-007-briefcase/adjunct-lecturer-k-007-briefcase-ko-20261007-ver-001.pdf` |
+| `/assets/downloads/adjunct-lecturer-k-007-briefcase/ko/adjunct-lecturer-k-007-briefcase-ko-20261007-ver-001.epub` | `adjunct-lecturer-k-007-briefcase/adjunct-lecturer-k-007-briefcase-ko-20261007-ver-001.epub` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-01/en/a-dictionary-of-galactic-extinction-part-01-en-20260929-ver-001.pdf` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-01-en-20260929-ver-001.pdf` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-01/en/a-dictionary-of-galactic-extinction-part-01-en-20260929-ver-001.epub` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-01-en-20260929-ver-001.epub` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-01/ja/a-dictionary-of-galactic-extinction-part-01-ja-20261004-ver-001.pdf` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-01-ja-20261004-ver-001.pdf` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-01/ja/a-dictionary-of-galactic-extinction-part-01-ja-20261004-ver-001.epub` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-01-ja-20261004-ver-001.epub` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-01/ko/a-dictionary-of-galactic-extinction-part-01-ko-20260929-ver-001.pdf` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-01-ko-20260929-ver-001.pdf` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-01/ko/a-dictionary-of-galactic-extinction-part-01-ko-20260929-ver-001.epub` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-01-ko-20260929-ver-001.epub` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-02/en/a-dictionary-of-galactic-extinction-part-02-en-20261004-ver-001.pdf` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-02-en-20261004-ver-001.pdf` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-02/en/a-dictionary-of-galactic-extinction-part-02-en-20261004-ver-001.epub` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-02-en-20261004-ver-001.epub` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-02/ko/a-dictionary-of-galactic-extinction-part-02-ko-20261004-ver-001.pdf` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-02-ko-20261004-ver-001.pdf` |
+| `/assets/downloads/a-dictionary-of-galactic-extinction/part-02/ko/a-dictionary-of-galactic-extinction-part-02-ko-20261004-ver-001.epub` | `a-dictionary-of-galactic-extinction/a-dictionary-of-galactic-extinction-part-02-ko-20261004-ver-001.epub` |
+
+이미지 본문, 배치, 크기, alt, 캡션과 전자책의 내용·버전·표기·다운로드 추적 속성은 변경하지 않는다. PDF/EPUB 발행 중단 정책은 그대로 적용한다. 파일 해시 동일성, R2 HTTP 응답, 실제 Pages 배포 및 사진 표시·다운로드는 별도 검증한다. 외부 도메인에서는 HTML download 속성이 무시될 수 있으므로 R2의 Content-Disposition 응답을 확인하고 필요하면 해당 전자책에 attachment 메타데이터를 설정한다. 이 설정은 현재 미완료이며 브라우저에 따라 PDF가 바로 열릴 수 있다.
+
 
 ## 8. 비용 및 사용량
 
@@ -200,8 +254,8 @@ R2 장애 시 사진 표시 또는 음악 재생이 실패할 수 있으나 문�
 3. 기존 DNS와 운영용 도메인 연결 방법을 조사하고 작가에게 변경 계획을 제시한다.
 4. MP3 13개 주소 전환은 소스 반영 완료 상태이므로 중복 작업하지 않는다. Pages 배포와 전곡 재생 및 파일 동일성을 별도 검증한다.
 5. 기존 GitHub MP3 및 다른 기존 미디어 파일을 이중 보존한다. 삭제를 이전 절차에 포함하지 않는다.
-6. 작가가 제공할 서울 사진, 칼라스 사진 및 세 작품군의 PDF/EPUB 직접 URL을 대조한 후 승인 범위 내에서 연결을 전환한다.
+6. 서울 사진 12개, 칼라스 사진 2개 및 PDF/EPUB 20개 주소 전환의 소스와 실제 배포를 별도로 검증한다. 기존 GitHub 파일은 보존한다.
 7. 비공개 백업 버킷, 최소 권한 API, GitHub Actions 일일 백업 및 복원 시험을 별도 작업으로 구축한다.
 8. 작업마다 실제 완료 상태와 미확인 사항을 본 문서에 갱신한다.
 
-본 문서의 최초 등록 이후 MP3 재생 주소 전환은 완료되었다. 사진 및 PDF/EPUB 링크 전환, 운영용 도메인 연결, DNS 변경 및 자동 백업 구축은 미완료이다. 공개 사이트의 문학적 구성과 발행 결정은 작가의 권한이다.
+본 문서의 최초 등록 이후 MP3 13개, 사진 14개, PDF/EPUB 20개의 연결 전환을 GitHub 소스에 반영한다. 실제 배포 및 개별 파일 응답 검증, 운영용 도메인 연결, DNS 변경 및 자동 백업 구축은 미완료이다. 공개 사이트의 문학적 구성과 발행 결정은 작가의 권한이다.
