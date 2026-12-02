@@ -10,10 +10,10 @@ https://jin-in-seoul.com
 
 ## Premodern Korean fiction translation
 
-- [Translation and editing principles for premodern Korean fiction](PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md) — English and Korean; thirteen principles, practical translation standards, and shared English terminology.
+- [Translation and editing principles for premodern Korean fiction](tales-from-premodern-korea/translation-guides/PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md) — English and Korean; thirteen principles, practical translation standards, and shared English terminology.
 
-- [Work-specific translation guide — The Tale of Jeon Unchi](JEON-UNCHI-TRANSLATION-GUIDE.md)
-- [Work-specific translation guide — The Tale of Master Rabbit](MASTER-RABBIT-TRANSLATION-GUIDE.md)
+- [Work-specific translation guide — The Tale of Jeon Unchi](tales-from-premodern-korea/translation-guides/JEON-UNCHI-TRANSLATION-GUIDE.md)
+- [Work-specific translation guide — The Tale of Master Rabbit](tales-from-premodern-korea/translation-guides/MASTER-RABBIT-TRANSLATION-GUIDE.md)
 
 ## Publication log maintenance
 

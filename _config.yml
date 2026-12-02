@@ -1,3 +1,5 @@
 title: Jin-in-Seoul
 url: https://jin-in-seoul.com
 timezone: Asia/Seoul
+exclude:
+  - tales-from-premodern-korea/translation-guides/
