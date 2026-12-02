@@ -95,7 +95,7 @@ permalink: /site-management/
       <aside class="management-overview" aria-label="Overview">
         <p>Jin-in-Seoul preserves literary works and their translations as independent HTML files. Its management documents record the principles of preservation, editing, translation, publication and technical maintenance, so that the works and the operation of the site remain independent of any particular software or administrator.</p>
         <p>This public edition presents the site's preservation, editorial, translation and maintenance principles. The approved Korean originals and complete bilingual management documents, including technical work history, remain in the repository. This page is reviewed separately and does not change automatically with internal maintenance.</p>
-        <p class="management-public-date"><strong>Last Updated:</strong> November 27, 2026</p>
+        <p class="management-public-date"><strong>Last Updated:</strong> December 2, 2026</p>
       </aside>
       <nav class="management-contents" aria-label="Contents">
         <strong>Contents</strong>
@@ -140,6 +140,8 @@ Jin-in-Seoul is a personal literary website presenting novels, short stories, ch
 
 - Official site: https://jin-in-seoul.com/
 - Publishing environment: GitHub Pages / Jekyll
+- Media delivery: Cloudflare R2 for photographs, audio and existing digital editions.
+- Literary texts, HTML and navigation remain independent of the external media service.
 - Existing work URLs and publication structures are maintained on a continuing basis.
 
 ## 6. Publication of Works
@@ -280,7 +282,7 @@ The following practices are excluded:
 
 ## 4. Audio management
 
-- Existing recordings and their published references are preserved.
+- Existing recordings and their original file paths are preserved for recovery. Approved playback references may use external media storage.
 - Replacements, renaming or alteration require the author's approval.
 - New audio is checked for playback, completeness and its relationship to the published work.
 
@@ -306,7 +308,8 @@ Assets stored in the repository contribute to repository size and, when publishe
 - No automatic image-count limit or universal per-essay size cap applies. Total size is a review signal, and the author decides the final composition. Improve compression or loading behavior first if a page is unusually heavy.
 
 - Audio and downloadable editions may use more storage than optimized photographs. Storage growth is reviewed periodically.
-- External hosting is not the default policy. Its adoption requires actual storage, bandwidth or operational needs that justify additional complexity.
+- Cloudflare R2 is used to deliver approved media and is the default storage service for new large media files. Existing media files are retained in GitHub as recovery copies, and independent backups are maintained.
+- External media delivery is separate from literary publication. A media-service outage must not prevent readers from accessing literary texts.
 {% endcapture %}
         {% assign management_html = public_management_snapshot | markdownify %}
         {% assign management_link_parts = management_html | split: '<a ' %}

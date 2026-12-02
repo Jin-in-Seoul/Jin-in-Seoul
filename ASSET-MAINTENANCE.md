@@ -20,7 +20,7 @@ This is a technical management document. The author determines which photographs
 
 ## 2. Current Repository Structure
 
-Current asset locations:
+Existing GitHub asset locations (retained for preservation and recovery):
 
 ```text
 assets/
@@ -46,23 +46,23 @@ Published pages are maintained separately from media:
 - `music/` — music pages; `assets/audio/music/` — MP3 recordings.
 - `downloads/` — digital-edition listing; `assets/downloads/` — PDF and EPUB files.
 
-This separation is intentional and must be preserved.
+This separation is intentional and must be preserved. Cloudflare R2 is the default delivery service for approved large media. Existing GitHub files and their original direct URLs remain available as recovery copies. New large media is stored in R2 with independent backup; small shared site assets may remain in GitHub. Literary HTML, CSS and navigation remain on GitHub.
 
 ## 3. Image Management
 
 ### 3.1 Storage location
 
-New Gray Note images are stored under `/assets/images/gray-note/`. New photo essays use descriptive subdirectories such as:
+Existing Gray Note images remain under `/assets/images/gray-note/`. New substantial photographic collections use R2, with descriptive folders directly under the media bucket. For example:
 
 ```text
-assets/images/gray-note/
+jin-in-seoul-media/
 └── venice-to-athens/
     ├── 01-venice-port.webp
     ├── 02-ferry-deck.webp
     └── 03-mediterranean-sea.webp
 ```
 
-These filenames are examples, not required names. Existing image paths must remain unchanged.
+These filenames are examples, not required names. Existing GitHub image paths are retained. Approved page references may be switched to matching R2 object URLs without renaming or deleting existing files.
 
 ### 3.2 Image optimization
 
@@ -102,11 +102,11 @@ Meaningful filenames and descriptive `alt` attributes are used. Where appropriat
 
 ### 4.1 Storage location
 
-Published audio remains under `/assets/audio/music/` and music pages under `/music/`. Consistency alone does not justify moving published files.
+Existing audio files remain under `/assets/audio/music/` as recovery copies and music pages remain under `/music/`. Approved playback references use R2, and new large audio files are stored in its `music/` folder with independent backup. Consistency alone does not justify moving or deleting published files.
 
 ### 4.2 Audio format and naming
 
-MP3 is the existing publication format and remains the default unless a change is approved. Duplicate copies of identical recordings are avoided. Established filename conventions and language suffixes such as `-ja` are preserved.
+MP3 is the existing publication format and remains the default unless a change is approved. Unnecessary duplicate copies within a storage location are avoided; intentional GitHub/R2 recovery copies and independent backups are preserved. Established filename conventions and language suffixes such as `-ja` are preserved.
 
 New files use descriptive lowercase filenames with hyphens.
 
@@ -126,7 +126,7 @@ Existing audio files must not be replaced or renamed without approval.
 
 ### 5.1 Storage location
 
-Digital editions are stored under `/assets/downloads/`, organized by work and language, with part directories where appropriate.
+Existing digital editions remain under `/assets/downloads/`, organized by work and language, with part directories where appropriate. Approved download links use matching R2 copies stored in a flat folder per work, retaining exact filenames and versions. This delivery change does not resume the suspended publication of digital editions.
 
 ```text
 assets/downloads/
@@ -190,15 +190,15 @@ Before publishing a photo essay or substantial new media collection:
 3. **Calculation of the combined size of all images used by the essay**, in addition to individual photograph sizes.
 4. Review of likely page-loading impact on mobile connections, including initial images and those loaded later.
 5. Review of relevant repository and GitHub Pages storage constraints.
-6. Avoidance of redundant copies and incremental uploads where useful.
+6. Avoidance of unnecessary duplicate copies while preserving intentional recovery copies and independent backups.
 
 **No automatic image-count limit or universal per-essay size cap applies.** Total size is a review signal, and the author decides the final composition. Improve compression or loading behavior first if a page is unusually heavy.
 
 Audio and downloadable editions may use more storage than optimized photographs. Storage growth is reviewed periodically.
 
-External hosting is not the default policy. Its adoption requires actual storage, bandwidth or operational needs that justify additional complexity.
+Cloudflare R2 is the default external storage and delivery service for approved new large media. Existing published media is retained in GitHub as well as R2; existing GitHub files must not be deleted as part of the link migration. External media must not become a prerequisite for reading literary texts or navigating the site.
 
-On December 2, 2026, Cloudflare R2 was introduced for a staged external-media storage trial. The verified setup, authorized migration boundaries and pending backup plan are recorded in [CLOUDFLARE-R2-MAINTENANCE.md](CLOUDFLARE-R2-MAINTENANCE.md). Existing published files and paths are retained as recovery copies even after an authorized switch to R2. As of December 2, 2026, all 13 published MP3 playback references in nine music pages have been switched to R2's development URL on an interim basis; source verification is complete, while full live playback and production-domain verification remain pending. Existing GitHub media files must not be deleted as part of this migration. New large media may use R2 with independent backup.
+On December 2, 2026, playback, image and download references for 47 existing media files (13 MP3 recordings, 14 photographs and 20 PDF/EPUB files) were switched to the R2 development URL on an interim basis. Source verification is complete; full live playback, image display, download behaviour, file-hash comparison and production-domain verification remain pending. The detailed setup, recovery path mapping, cost controls and planned private daily backups are recorded in [CLOUDFLARE-R2-MAINTENANCE.md](CLOUDFLARE-R2-MAINTENANCE.md). Automated failover and daily backups are not yet implemented.
 
 ## 8. Publication Checklist
 
