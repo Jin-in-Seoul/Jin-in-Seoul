@@ -22,6 +22,7 @@ https://jin-in-seoul.com
 ## Asset maintenance
 
 - [Images, audio, PDF/EPUB storage and publication policy](ASSET-MAINTENANCE.md) — preservation of existing paths and originals, web photograph optimization, aggregate image-size review, and the November 2, 2026 digital-edition suspension.
+- [Cloudflare R2 media storage and backup handover](CLOUDFLARE-R2-MAINTENANCE.md) — current setup, staged migration, DNS, costs, and planned daily backups.
 
 ## CSS maintenance
 

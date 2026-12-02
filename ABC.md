@@ -32,6 +32,7 @@ Jin-in-Seoul은 작품의 창작 및 발행에 사용되는 필명이다. 공개
 | [SEO-MAINTENANCE.md](SEO-MAINTENANCE.md) | 검색엔진 최적화 및 검사 |
 | [PUBLICATION-LOG-POLICY.md](PUBLICATION-LOG-POLICY.md) | 발행 기록 |
 | [ASSET-MAINTENANCE.md](ASSET-MAINTENANCE.md) | 디지털 자산 |
+| [CLOUDFLARE-R2-MAINTENANCE.md](CLOUDFLARE-R2-MAINTENANCE.md) | 외부 미디어 저장소 및 백업 운영·인수인계 |
 | [PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md](tales-from-premodern-korea/translation-guides/PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md) | 한국의 옛소설 공통 번역 원칙 및 용어집 |
 | [JEON-UNCHI-TRANSLATION-GUIDE.md](tales-from-premodern-korea/translation-guides/JEON-UNCHI-TRANSLATION-GUIDE.md) | 전운치전 작품별 번역 가이드 |
 | [MASTER-RABBIT-TRANSLATION-GUIDE.md](tales-from-premodern-korea/translation-guides/MASTER-RABBIT-TRANSLATION-GUIDE.md) | 토끼전 작품별 번역 가이드 |
