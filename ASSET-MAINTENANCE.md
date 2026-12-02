@@ -198,7 +198,7 @@ Audio and downloadable editions may use more storage than optimized photographs.
 
 External hosting is not the default policy. Its adoption requires actual storage, bandwidth or operational needs that justify additional complexity.
 
-On December 2, 2026, Cloudflare R2 was introduced for a staged external-media storage trial. The verified setup, authorized migration boundaries and pending backup plan are recorded in [CLOUDFLARE-R2-MAINTENANCE.md](CLOUDFLARE-R2-MAINTENANCE.md). Existing published paths remain in force until an individually authorized migration has been verified.
+On December 2, 2026, Cloudflare R2 was introduced for a staged external-media storage trial. The verified setup, authorized migration boundaries and pending backup plan are recorded in [CLOUDFLARE-R2-MAINTENANCE.md](CLOUDFLARE-R2-MAINTENANCE.md). Existing published files and paths are retained as recovery copies even after an authorized switch to R2. As of December 2, 2026, all 13 published MP3 playback references in nine music pages have been switched to R2's development URL on an interim basis; source verification is complete, while full live playback and production-domain verification remain pending. Existing GitHub media files must not be deleted as part of this migration. New large media may use R2 with independent backup.
 
 ## 8. Publication Checklist
 
