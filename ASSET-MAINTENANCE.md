@@ -198,7 +198,7 @@ Audio and downloadable editions may use more storage than optimized photographs.
 
 Cloudflare R2 is the default external storage and delivery service for approved new large media. Existing published media is retained in GitHub as well as R2; existing GitHub files must not be deleted as part of the link migration. External media must not become a prerequisite for reading literary texts or navigating the site.
 
-On December 2, 2026, playback, image and download references for 47 existing media files (13 MP3 recordings, 14 photographs and 20 PDF/EPUB files) were switched to the R2 development URL on an interim basis. Source verification is complete; full live playback, image display, download behaviour, file-hash comparison and production-domain verification remain pending. The detailed setup, recovery path mapping, cost controls and planned private daily backups are recorded in [CLOUDFLARE-R2-MAINTENANCE.md](CLOUDFLARE-R2-MAINTENANCE.md). Automated failover and daily backups are not yet implemented.
+On December 2, 2026, playback, image and download references for 47 existing media files (13 MP3 recordings, 14 photographs and 20 PDF/EPUB files) were switched to the R2 development URL on an interim basis. Source verification is complete, and the author has confirmed that the links work on the live site. Detailed HTTP response checks and file-hash comparison remain pending. A production domain will be considered if visitor numbers increase or delivery limits become a problem. The detailed setup, recovery path mapping, cost controls and planned private daily backups are recorded in [CLOUDFLARE-R2-MAINTENANCE.md](CLOUDFLARE-R2-MAINTENANCE.md). Automated failover and daily backups are not yet implemented.
 
 ## 8. Publication Checklist
 

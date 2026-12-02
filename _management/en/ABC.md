@@ -18,8 +18,11 @@ Jin-in-Seoul is a personal literary website presenting novels, short stories, ch
 - Repository: Jin-in-Seoul/Jin-in-Seoul
 - Production branch: main
 - Publishing environment: GitHub Pages / Jekyll
+- External media delivery: Cloudflare R2 (photographs, audio and existing PDF/EPUB editions)
 
-- Existing work URLs and publication structures are maintained on a continuing basis.
+- Existing work URLs and publication structures are maintained on a continuing basis. Literary texts, HTML, CSS and navigation remain on GitHub; an external media storage outage must not prevent access to literary works.
+
+- Existing public media is retained in both GitHub and Cloudflare R2. Switching references to R2 does not authorise deletion of existing GitHub files. New large media uses R2 as its default storage service, with independent backups. Detailed storage, linking and recovery procedures follow the asset and Cloudflare R2 maintenance regulations.
 
 ## 4. Management Regulations
 
@@ -32,9 +35,13 @@ These regulations establish the fundamental principles of site operation. Unders
 | [SEO-MAINTENANCE.md](SEO-MAINTENANCE.md) | Search engine optimisation and audits |
 | [PUBLICATION-LOG-POLICY.md](PUBLICATION-LOG-POLICY.md) | Publication records |
 | [ASSET-MAINTENANCE.md](ASSET-MAINTENANCE.md) | Digital assets |
-| [PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md](PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md) | Shared translation principles and glossary for premodern Korean fiction |
-| [JEON-UNCHI-TRANSLATION-GUIDE.md](JEON-UNCHI-TRANSLATION-GUIDE.md) | Work-specific translation guide for The Tale of Jeon Unchi |
-| [MASTER-RABBIT-TRANSLATION-GUIDE.md](MASTER-RABBIT-TRANSLATION-GUIDE.md) | Work-specific translation guide for The Tale of Master Rabbit |
+| [CLOUDFLARE-R2-MAINTENANCE.md](../../CLOUDFLARE-R2-MAINTENANCE.md) | External media storage, backup operation and handover |
+| [PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md](../../tales-from-premodern-korea/translation-guides/PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md) | Shared translation principles and glossary for premodern Korean fiction |
+| [JEON-UNCHI-TRANSLATION-GUIDE.md](../../tales-from-premodern-korea/translation-guides/JEON-UNCHI-TRANSLATION-GUIDE.md) | Work-specific translation guide for The Tale of Jeon Unchi |
+| [MASTER-RABBIT-TRANSLATION-GUIDE.md](../../tales-from-premodern-korea/translation-guides/MASTER-RABBIT-TRANSLATION-GUIDE.md) | Work-specific translation guide for The Tale of Master Rabbit |
+| [YANGBAN-TRANSLATION-GUIDE.md](../../tales-from-premodern-korea/translation-guides/YANGBAN-TRANSLATION-GUIDE.md) | Work-specific translation guide for The Tale of the Yangban |
+
+The shared and work-specific premodern Korean fiction translation guides are maintained in `tales-from-premodern-korea/translation-guides/`.
 
 - Both these regulations and the relevant detailed regulations apply to site management. Historical work records are distinguished from the current operating state, which is determined by the actual latest files on main. Conflicts between regulations require clarification and approval before changes are made.
 

@@ -18,8 +18,11 @@ Jin-in-Seoul은 소설, 단편소설, 동화, 에세이, 하이쿠, 음악 및 �
 - 저장소: Jin-in-Seoul/Jin-in-Seoul
 - 운영 브랜치: main
 - 발행 환경: GitHub Pages / Jekyll
+- 외부 미디어 제공: Cloudflare R2 (사진, 음악 및 기존 PDF/EPUB)
 
-- 기존 작품의 URL과 발행 구조는 지속적으로 유지하는 것을 원칙으로 한다.
+- 기존 작품의 URL과 발행 구조는 지속적으로 유지하는 것을 원칙으로 한다. 작품 본문과 HTML, CSS 및 탐색 구조는 GitHub에 유지하며, 외부 미디어 저장소의 장애가 문학 작품의 열람을 차단하지 않도록 한다.
+
+- 기존 공개 미디어는 GitHub와 Cloudflare R2에 이중 보존하며, R2 연결 전환을 이유로 기존 GitHub 파일을 삭제하지 않는다. 신규 대용량 미디어는 R2를 기본 저장소로 사용하고 독립 백업을 유지한다. 세부 저장·연결·복구 절차는 자산 관리 규정 및 Cloudflare R2 관리 규정에 따른다.
 
 ## 4. 관리 규정의 체계
 
@@ -32,9 +35,13 @@ Jin-in-Seoul은 소설, 단편소설, 동화, 에세이, 하이쿠, 음악 및 �
 | [SEO-MAINTENANCE.md](SEO-MAINTENANCE.md) | 검색엔진 최적화 및 검사 |
 | [PUBLICATION-LOG-POLICY.md](PUBLICATION-LOG-POLICY.md) | 발행 기록 |
 | [ASSET-MAINTENANCE.md](ASSET-MAINTENANCE.md) | 디지털 자산 |
-| [PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md](PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md) | 한국의 옛소설 공통 번역 원칙 및 용어집 |
-| [JEON-UNCHI-TRANSLATION-GUIDE.md](JEON-UNCHI-TRANSLATION-GUIDE.md) | 전운치전 작품별 번역 가이드 |
-| [MASTER-RABBIT-TRANSLATION-GUIDE.md](MASTER-RABBIT-TRANSLATION-GUIDE.md) | 토끼전 작품별 번역 가이드 |
+| [CLOUDFLARE-R2-MAINTENANCE.md](../../CLOUDFLARE-R2-MAINTENANCE.md) | 외부 미디어 저장소 및 백업 운영·인수인계 |
+| [PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md](../../tales-from-premodern-korea/translation-guides/PREMODERN-KOREAN-FICTION-TRANSLATION-GUIDE.md) | 한국의 옛소설 공통 번역 원칙 및 용어집 |
+| [JEON-UNCHI-TRANSLATION-GUIDE.md](../../tales-from-premodern-korea/translation-guides/JEON-UNCHI-TRANSLATION-GUIDE.md) | 전운치전 작품별 번역 가이드 |
+| [MASTER-RABBIT-TRANSLATION-GUIDE.md](../../tales-from-premodern-korea/translation-guides/MASTER-RABBIT-TRANSLATION-GUIDE.md) | 토끼전 작품별 번역 가이드 |
+| [YANGBAN-TRANSLATION-GUIDE.md](../../tales-from-premodern-korea/translation-guides/YANGBAN-TRANSLATION-GUIDE.md) | 양반전 작품별 번역 가이드 |
+
+한국의 옛소설 공통 번역 가이드와 작품별 번역 가이드는 모두 `tales-from-premodern-korea/translation-guides/` 폴더에서 관리한다.
 
 - 사이트 관리에는 본 규정과 해당 분야의 세부 규정이 함께 적용된다. 과거 작업 기록과 현재 운영 상태는 구분하며, 최신 main의 실제 파일 상태를 기준으로 한다. 규정 사이에 충돌이 발견되면 변경에 앞서 확인과 승인을 거친다.
 
