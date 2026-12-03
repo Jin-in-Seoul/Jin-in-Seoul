@@ -117,6 +117,11 @@
       .music-shuffle-actions button:disabled { opacity: .4; cursor: default; }
       #shuffle-audio { width: 100%; max-width: 420px; display: block; }
       .music-shuffle-count { margin: .5rem 0 0; font-size: .83rem; color: #777; }
+      @media (max-width: 600px) {
+        .music-shuffle-actions { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, .7fr); gap: .45rem; }
+        .music-shuffle-actions button { min-width: 0; padding: .65rem .25rem; font-size: .82rem; white-space: nowrap; text-align: center; }
+        #shuffle-audio { max-width: none; }
+      }
     </style>
     <script>
       (() => {
