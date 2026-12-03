@@ -109,6 +109,8 @@ def plan(root, spec, input_dir):
             if "{%" not in xml and "{{" not in xml:
                 ET.fromstring(xml)
         else:
+            if 'id="publication-log-ko"' in original:
+                print("Publication Log: English proposal only; add and verify the corresponding Korean record before applying.", file=sys.stderr)
             marker = '    <div class="publication-log">'
             dates = re.findall(r'<h2>([A-Za-z]+ [0-9]+, [0-9]{4})</h2>', original)
             require(bool(dates) and date >= dt.datetime.strptime(dates[0], "%B %d, %Y").date(), "Backdated log requires manual review")

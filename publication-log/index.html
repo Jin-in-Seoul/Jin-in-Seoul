@@ -37,6 +37,13 @@
   </script>
   <link rel="stylesheet" href="/assets/style.css?v=046">
   <style>
+    .publication-log-heading { display:flex; align-items:baseline; flex-wrap:wrap; gap:12px 18px; }
+    .publication-log-heading h1 { margin-left:0; }
+    .publication-log-switch { display:inline-flex; align-items:center; flex-wrap:wrap; gap:4px; font-size:14px; }
+    .publication-log-switch[hidden], .publication-log[hidden] { display:none !important; }
+    .publication-log-switch button { font:inherit; color:inherit; background:transparent; border:1px solid #d8d8d8; padding:5px 9px; border-radius:3px; cursor:pointer; }
+    .publication-log-switch button[aria-pressed="true"] { background:#eee; color:#222; border-color:#999; }
+    .publication-log-switch button:focus-visible { outline:2px solid currentColor; outline-offset:3px; }
     .publication-log { max-width: 700px; margin-top: 46px; }
     .publication-log section { margin-top: 52px; }
     .publication-log h2 { margin: 0 0 24px; padding-bottom: 10px; }
@@ -57,7 +64,13 @@
 <body>
   <main class="shell">
     {% include header.html %}
-<h1>Publication Log</h1>
+    <div class="publication-log-heading">
+      <div class="publication-log-switch" id="publication-log-switch" role="group" aria-label="Publication Log language" hidden>
+        <button type="button" data-log-lang="en" lang="en" aria-pressed="true">English</button>
+        <button type="button" data-log-lang="ko" lang="ko" aria-pressed="false">한국어</button>
+      </div>
+      <h1 id="publication-log-title">Publication Log</h1>
+    </div>
 
     <div class="publication-log">
       <section>
@@ -580,6 +593,562 @@
       </section>
 
     </div>
+
+    <div class="publication-log" id="publication-log-ko" lang="ko" hidden>
+      <section>
+        <h2>2026년 12월 2일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>말로 해서 들을 사람이면 애당초 하지 않았을 테니, 말할 필요가 없어진 세상</em> — <em>일상의 숨겨진 비용에 대하여</em> 영어·일본어·한국어판 추가</li>
+          <li><em>조용한 아침의 나라</em> — <em>『양반전』에 대하여</em>: 일본어판 추가</li>
+          <li><em>블랙홀에 던진 책</em> — <em>『은하 멸망 사전』의 창작 과정에서</em>: 일본어판 추가</li>
+          <li><em>남은 레고 조각들</em> — <em>앤트로픽의 수학자가 클로드와 함께 리만 가설을 증명했다는 소식을 듣고</em>: 일본어판 추가</li>
+        </ul>
+        <h3>운영 및 관리</h3>
+        <ul>
+          <li>미디어 제공 및 관리 정책 갱신 — 사진, 음원 및 기존 디지털 판본에 Cloudflare R2를 도입하고 기존 GitHub 사본은 보존함.</li>
+        </ul>
+        <h3>한국의 옛소설</h3>
+        <ul>
+          <li><em>양반전</em> — 작품 해설과 함께 일본어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 12월 1일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>일본어판 — 제2부 1–16장 추가</li>
+        </ul>
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>조용한 아침의 나라</em> — <em>『양반전』에 대하여</em> 영어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 30일</h2>
+        <h3>한국의 옛소설</h3>
+        <ul>
+          <li><em>양반전</em> — 박지원 작, 작품 해설과 함께 영어·현대 한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 27일</h2>
+        <h3>한국의 옛소설</h3>
+        <ul>
+          <li><em>토끼전</em> — 1848년 경판본 <em>토생전</em>을 기준으로 영어·현대 한국어판 추가</li>
+        </ul>
+        <h3>운영 및 관리</h3>
+        <ul>
+          <li>운영 및 관리 페이지 추가 — 사이트 운영, 편집 및 기술적 유지보수 원칙 소개.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 25일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>블랙홀에 던진 책</em> — <em>『은하 멸망 사전』의 창작 과정에서</em> 영어·한국어판 추가</li>
+        </ul>
+
+        <h3>한국의 옛소설</h3>
+        <ul>
+          <li>한국의 옛소설을 소개하는 새 섹션 추가</li>
+          <li><em>전우치전</em> — 1847년 경판 37장본을 기준으로 영어·현대 한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 24일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>남은 레고 조각들</em> — <em>앤트로픽의 수학자가 클로드와 함께 리만 가설을 증명했다는 소식을 듣고</em> 영어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 24일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>Callas à Paris</em> — 영어·일본어·프랑스어·한국어 다국어 사진 일기를 한 페이지에 공개</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 18일</h2>
+        <h3><em>엘리안 모르의 마지막 무자비</em><span class="publication-book-subtitle"><em>은하 멸망 사전</em> 10권 연작 중 제2권</span></h3>
+        <ul><li>제1부 — <em>#난방</em> 영어·한국어판 추가</li></ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 16일</h2>
+        <h3><em>엘리안 모르의 마지막 무자비</em><span class="publication-book-subtitle"><em>은하 멸망 사전</em> 10권 연작 중 제2권</span></h3>
+        <ul>
+          <li>제1부 — <em>#함장</em> 영어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 11일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>물질과 반물질, 그리고 두 개의 우주</em> — <em>우주의 대칭성과 《테넷》의 시간 역행에 관한 가설</em>. 일본어·프랑스어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 10일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>AI 시대의 거짓말쟁이 역설</em> 영어·일본어·프랑스어·한국어판 추가</li>
+          <li><em>물질과 반물질, 그리고 두 개의 우주</em> — <em>우주의 대칭성과 《테넷》의 시간 역행에 관한 가설</em>. 영어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 8일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>우주는 정말 별들로 가득한가</em> — <em>2026년 미국 중간선거를 보고 나서</em>. 영어·일본어·프랑스어·한국어판 추가</li>
+          <li><em>조너선 스위프트의 《하인들에게 주는 지침》에서 착안한 세 편의 실용적인 업무 지침</em>. 영어·일본어·프랑스어·한국어판 추가</li>
+          <li><em>사고실험 노트 — 26개의 질문과 답변의 기록</em> — <em>은하 멸망 사전</em>의 보충 자료로 일본어·프랑스어판 추가</li>
+          <li><em>블랙홀을 90도 돌렸을 때</em> — <em>은하 멸망 사전</em>의 보충 자료로 일본어·프랑스어판 추가</li>
+          <li><em>전자는 어디로 갔을까</em> — <em>은하 멸망 사전</em>의 보충 자료로 일본어·프랑스어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 7일</h2>
+        <h3>하이쿠</h3>
+        <ul>
+          <li><em>無重力の秋 — Weightless Autumn</em> 영어·프랑스어·일본어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 4일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li>영어판 — <em>블랙홀을 90도 돌렸을 때</em>를 <em>은하 멸망 사전</em>의 보충 자료로 추가</li>
+          <li><em>전자는 어디로 갔을까</em>를 <em>은하 멸망 사전</em>의 보충 자료로 영어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 3일</h2>
+        <h3>Gray Note</h3>
+        <ul>
+          <li>한국어판 — <em>블랙홀을 90도 돌렸을 때</em>를 <em>은하 멸망 사전</em>의 보충 자료로 추가</li>
+        </ul>
+        <h3>하이쿠</h3>
+        <ul>
+          <li><em>私たちの敵 — Our Enemy</em> 영어·프랑스어·일본어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 11월 2일</h2>
+        <h3>디지털 판본 — 발행 공지</h3>
+        <div class="publication-notice">
+          <p>작품의 최신 판본은 이 사이트에서 읽을 수 있다. 『은하 멸망 사전』과 Sweater는 목차 아래의 View All을 선택하면 전체 본문을 읽을 수 있다.</p>
+          <p>PDF 및 EPUB 판본을 제작하고 검토하는 데 소설을 쓰는 것보다 더 많은 시간이 들었다. 이에 신뢰할 수 있는 제작 절차가 마련될 때까지 다운로드 파일의 추가 업로드와 갱신을 중단하기로 했다. 이 기간에는 기존 PDF 및 EPUB 파일의 오류도 수정하지 않는다.</p>
+        </div>
+
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>사고실험 노트 — 26개의 질문과 답변의 기록</em>을 <em>은하 멸망 사전</em>의 보충 자료로 영어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 28일</h2>
+        <h3>코코와 인형 친구들</h3>
+        <ul>
+          <li>프랑스어판 추가</li>
+        </ul>
+
+        
+        <h3>형의 인생</h3>
+        <ul>
+          <li>일본어·프랑스어판 추가</li>
+        </ul>
+        <h3>시간강사 K의 007가방</h3>
+        <ul>
+          <li>일본어·프랑스어판 추가</li>
+        </ul>
+        <h3>여진</h3>
+        <ul>
+          <li>일본어·프랑스어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 27일</h2>
+        <h3>은하 멸망 사전 — 10권의 문학 연작</h3>
+        <ul>
+          <li><em>은하 멸망 사전</em>은 10권의 문학 연작으로 기획되었다. 첫 여섯 권의 제목과 핵심 구상은 이미 마련되었으며, 연작의 집필이 진행 중이다.</li>
+          <li>계획된 작품:
+            <ul>
+              <li>제1권 — <em>은하 멸망 사전</em></li>
+              <li>제2권 — <em>엘리안 모르의 마지막 무자비</em></li>
+              <li>제3권 — <em>느린 배</em></li>
+              <li>제4권 — <em>The People of Bad Sleep</em></li>
+              <li>제5권 — <em>The Enemy Is War Itself</em></li>
+              <li>제6권 — <em>My Name Is Lucy</em></li>
+              <li>제7–10권 — 제목 미공개</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 25일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>영어판 — 제4부 4–12장, 제5부 1–7장, 부록 — <em>은하에서 길 잃은 자를 위한 색인</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 23일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>영어판 — 제4부 2–3장 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 20일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>영어판 — 제3부 10–15장, 제4부 1장 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 19일</h2>
+        <h3>음악</h3>
+        <ul>
+          <li>일본어 버전 — <em>Autumn Rain, Blue Night — 秋雨、青い夜</em>, <em>Fingertips — 指先</em>, <em>Fried Food — 揚げ物</em>, <em>Shadow — 影</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 18일</h2>
+        <h3>음악</h3>
+        <ul>
+          <li><em>Autumn Rain, Blue Night — 가을비 푸른밤</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 16일</h2>
+        <h3>하이쿠</h3>
+        <ul>
+          <li><em>来るはずの秋 — The Promised Autumn</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 15일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>한국어판 — 부록 — <em>은하에서 길 잃은 자를 위한 색인</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 14일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>한국어판 — 제4부 1–12장 추가</li>
+          <li>한국어판 — 제5부 1–7장 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 13일</h2>
+        <h3>음악</h3>
+        <ul>
+          <li><em>Points, Lines and Planes — 점과 선과 면</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 10일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>한국어판 — 제3부 15장 추가</li>
+        </ul>
+        <h3>음악</h3>
+        <ul>
+          <li><em>Fried Food — 튀김</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 9일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>영어판 — 제3부 8–9장 추가</li>
+          <li>한국어판 — 제3부 10–14장 추가</li>
+        </ul>
+
+        <h3>시간강사 K의 007가방</h3>
+        <ul>
+          <li>영어 단편집 — 7편 추가, 무료 PDF 및 EPUB 판본 추가</li>
+        </ul>
+
+        <h3>사이트 갱신 — 전체 본문 검색 기능 추가</h3>
+        <ul>
+          <li>Jin-in-Seoul에 공개된 작품 전체를 대상으로 다국어 검색 기능을 제공한다. 독자는 영어·일본어·프랑스어·한국어로 제목과 본문을 검색할 수 있다. 아카이브 검색</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 8일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>한국어판 — 제3부 8–9장 추가</li>
+        </ul>
+
+        <h3>시간강사 K의 007가방</h3>
+        <ul>
+          <li>한국어 단편집 — 문단 간격을 수정한 PDF 판본 갱신, EPUB 판본도 이용 가능</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 7일</h2>
+        <h3>시간강사 K의 007가방</h3>
+        <ul>
+          <li>한국어 단편집 — 7편 추가, 무료 PDF 및 EPUB 판본 추가</li>
+        </ul>
+
+        <h3>코코와 인형 친구들</h3>
+        <ul>
+          <li>영어·일본어·한국어판 추가</li>
+        </ul>
+
+        <h3>여진</h3>
+        <ul>
+          <li>영어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 6일</h2>
+        <h3>형의 인생</h3>
+        <ul>
+          <li>영어·한국어판 추가</li>
+        </ul>
+
+        <h3>시간강사 K의 007가방</h3>
+        <ul>
+          <li>영어·한국어판 추가</li>
+        </ul>
+
+        <h3>하이쿠</h3>
+        <ul>
+          <li><em>落ち葉の道 — Leaf-Strewn Road</em> 추가</li>
+        </ul>
+
+      </section>
+
+      <section>
+        <h2>2026년 10월 5일</h2>
+        <h3>책이 왕초야</h3>
+        <ul>
+          <li>영어·일본어·프랑스어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 4일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>제2부 — 영어·한국어 무료 PDF 및 EPUB 판본 추가</li>
+          <li>일본어판 — 제1부 5–9장 추가</li>
+          <li>제1부 — 일본어 무료 PDF 및 EPUB 판본 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 3일</h2>
+        <h3>Sweater</h3>
+        <ul>
+          <li>일본어판 — 무료 PDF 및 EPUB 판본 추가</li>
+        </ul>
+
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>영어판 — 제2부 14–16장 추가</li>
+          <li>영어판 — 제3부 1–7장 추가</li>
+        </ul>
+
+        <h3>하이쿠</h3>
+        <ul>
+          <li><em>秋の仕事場 — Autumn Studio</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 2일</h2>
+        <h3>Sweater</h3>
+        <ul>
+          <li>일본어판 — 4–12장 추가</li>
+        </ul>
+
+        <h3>하이쿠</h3>
+        <ul>
+          <li><em>トマトスープ — Tomato Soup</em>, <em>左腕の痛み — The Left Arm</em>, <em>タイレノール神 — Tylenol God</em>, <em>秋の一万歩 — Ten Thousand Steps in Autumn</em> 추가</li>
+        </ul>
+
+        <h3>음악</h3>
+        <ul>
+          <li><em>Distant Light — 멀리 있는 빛</em> 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 10월 1일</h2>
+
+
+        <h3>단편소설</h3>
+        <ul>
+          <li>일본어판 — <em>오후만 있던 일요일</em>, <em>마리화나</em>, <em>훔친 오후</em>, <em>논리학의 기초</em> 추가</li>
+        </ul>
+
+        <h3>음악</h3>
+        <ul>
+          <li><em>Stolen Afternoon — 훔친 오후</em> 추가</li>
+          <li><em>Gray Notebook — 회색 노트</em> 추가</li>
+          <li><em>Shadow — 그림자</em> 추가</li>
+          <li><em>Fingertips — 손끝</em> 추가</li>
+          <li><em>On the Street — 거리에서</em> 추가</li>
+        </ul>
+
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>2026년 봄에서 여름까지 — 서울에서 살기</em> — 사진 에세이 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 9월 30일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>영어판 — 제2부 7–13장 추가</li>
+        </ul>
+
+        <h3>허수아비 거리</h3>
+        <ul>
+          <li>1–4장 영어·일본어·프랑스어·한국어판 추가</li>
+        </ul>
+
+        <h3>Sweater</h3>
+        <ul>
+          <li>영어·프랑스어 무료 PDF 및 EPUB 판본 추가</li>
+        </ul>
+
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>촛불 하나에서 시작된 은하</em> 영어·일본어·프랑스어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 9월 29일</h2>
+        <h3>Sweater</h3>
+        <ul>
+          <li>일본어판 — 2–3장 추가</li>
+        </ul>
+
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>영어판 — 제2부 5–6장 추가</li>
+          <li>제1부 — 영어·한국어 무료 PDF 및 EPUB 판본 추가</li>
+        </ul>
+
+        <h3>Gray Note</h3>
+        <ul>
+          <li><em>번역 원칙</em> 영어·일본어·프랑스어·한국어판 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 9월 28일</h2>
+        <h3>Sweater</h3>
+        <ul>
+          <li>일본어판 — 1장 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 9월 27일</h2>
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>영어판 — 제2부 1–4장 추가</li>
+          <li>한국어판 — 제1부 5–9장, 제2부, 제3부 1–7장 추가</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2026년 9월 26일</h2>
+
+        <h3>은하 멸망 사전</h3>
+        <ul>
+          <li>제1부 1–4장 영어·프랑스어·한국어판 추가</li>
+        </ul>
+
+        <h3>Sweater</h3>
+        <ul>
+          <li>영어·프랑스어판 추가</li>
+        </ul>
+
+        <h3>단편소설</h3>
+        <ul>
+          <li><em>오후만 있던 일요일</em>, <em>마리화나</em>, <em>훔친 오후</em>, <em>논리학의 기초</em> 영어·프랑스어·한국어판 추가</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <script>
+    (function () {
+      var controls = document.getElementById('publication-log-switch');
+      var title = document.getElementById('publication-log-title');
+      var english = document.querySelector('.publication-log');
+      var korean = document.getElementById('publication-log-ko');
+      if (!controls || !title || !english || !korean) return;
+      english.setAttribute('lang', 'en');
+      function show(lang) {
+        var isKorean = lang === 'ko';
+        english.hidden = isKorean;
+        korean.hidden = !isKorean;
+        title.textContent = isKorean ? '출판 기록' : 'Publication Log';
+        title.lang = isKorean ? 'ko' : 'en';
+        controls.setAttribute('aria-label', isKorean ? '출판 기록 언어' : 'Publication Log language');
+        controls.querySelectorAll('button').forEach(function (button) {
+          button.setAttribute('aria-pressed', String(button.dataset.logLang === lang));
+        });
+      }
+      controls.addEventListener('click', function (event) {
+        var button = event.target.closest('button[data-log-lang]');
+        if (!button) return;
+        var lang = button.dataset.logLang;
+        show(lang);
+        var url = new URL(window.location.href);
+        if (lang === 'ko') url.searchParams.set('lang', 'ko');
+        else url.searchParams.delete('lang');
+        window.history.replaceState(null, '', url.toString());
+      });
+      show(new URLSearchParams(window.location.search).get('lang') === 'ko' ? 'ko' : 'en');
+      controls.hidden = false;
+    }());
+    </script>
 
     {% include footer.html %}
   </main>

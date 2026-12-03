@@ -150,6 +150,8 @@ def plan(root, spec, input_dir):
 
     path = "publication-log/index.html"
     original = read(root, path)
+    if 'id="publication-log-ko"' in original:
+        print("Publication Log: English proposal only; add and verify the corresponding Korean record before applying.", file=sys.stderr)
     marker = '    <div class="publication-log">'
     require(original.count(marker) == 1, "Publication Log anchor ambiguous")
     dates = re.findall(r'<h2>([A-Za-z]+ [0-9]+, [0-9]{4})</h2>', original)

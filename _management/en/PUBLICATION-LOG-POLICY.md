@@ -12,12 +12,12 @@ This document establishes the rules for maintaining that record consistently ove
 
 ## 2. Record language and work titles
 
-- Log dates, headings, prose and descriptions are written in English.
-- Each work's established English title serves as its common identifier, including when recording Japanese, French, and Korean editions.
+- English remains the reference record. The same page offers English and Korean language buttons, with directly translated dates, headings, subtitles, entries and notices. Both versions are updated together. Japanese and French display versions may be added later with separate approval.
+- The English display retains established English titles as common identifiers. The Korean display uses established Korean titles; titles not yet established in Korean and existing multilingual proper titles retain their original forms.
 - English titles are verified against the live English edition, listing or other approved source before entry. New official titles are not established by guesswork or retranslation.
 - Where a section heading already identifies the work in English, the language-specific entry may simply say "Japanese edition — Chapters 1–4 added" without repeating its title.
-- Groups of short stories use the same approved English titles in every language entry.
-- Appendix titles in the Publication Log use the established official English title, regardless of edition language. The applicable title is **Appendix — An Index for Those Lost in the Galaxy** for the corresponding Korean and English editions of *A Dictionary of Galactic Extinction*. The edition's own published table of contents may retain its language-specific title. Invented translations and confusion between this common title and individual edition dates or language identities are excluded.
+- Groups of short stories use the same approved titles consistently within each display language.
+- The English display uses **Appendix — An Index for Those Lost in the Galaxy**; the Korean display uses the approved title **부록 — 은하에서 길 잃은 자를 위한 색인**.
 - **Exceptions:** Haiku may retain Japanese originals with English titles; Music may retain the existing English/Korean/Japanese bilingual or multilingual song-title presentation. Standardization of those titles requires author approval.
 
 ## 3. Language order
@@ -52,9 +52,9 @@ The following terms correspond to the event that actually occurred:
 
 ## 6. Titles, subtitles, and consistency
 
-- The same approved English title applies wherever a work recurs in the log.
+- Each work's approved title in the display language is used consistently wherever it recurs.
 - Where a particular log entry includes the work's subtitle, the same approved subtitle applies to later dated entries referring to that release when relevant. A later language release alone does not justify silently dropping a subtitle.
-- New releases require consistency verification between the English page title and subtitle, index/listing and proposed log entry, rather than conjecture.
+- New releases require consistency verification between approved titles and subtitles, the listing and both display versions of the log, rather than conjecture.
 - Original wording in Haiku and Music is preserved under their exceptions.
 
 ## 7. Editing and publishing procedure
@@ -65,7 +65,7 @@ The following terms correspond to the event that actually occurred:
 4. Each language edition or chapter is verified against actual publication; unrelated historical entries remain unchanged.
 5. Review alone does not authorize GitHub changes. Changes require explicit authorization.
 6. Authorized changes to `main` require the latest file SHA and preservation of intervening changes.
-7. Post-commit verification includes retrieval of the file and confirmation of text, dates, language order, titles, subtitle consistency and preservation of previous records.
+7. English-only proposals from release planning tools must not be applied until the corresponding Korean entry is added and dates, entries and notices are checked in both displays. Post-commit verification includes retrieval of the file and confirmation of text, dates, language order, titles, subtitle consistency and preservation of previous records.
 8. Verification includes GitHub Pages deployment and applicable repository audits. Source commits and completed live deployment are recorded separately.
 
 ## 8. Scope and safeguards
