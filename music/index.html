@@ -92,6 +92,100 @@
       </article>
     </section>
 
+
+    <section class="music-shuffle" aria-label="Shuffle all music">
+      <h2>Shuffle All Music</h2>
+      <p class="music-shuffle-description">Play all 13 recordings in random order, without repeats until every recording has played.</p>
+      <p id="shuffle-track" class="music-shuffle-track" aria-live="polite">Select Shuffle &amp; Play to begin.</p>
+      <div class="music-shuffle-actions">
+        <button id="shuffle-start" type="button">Shuffle &amp; Play</button>
+        <button id="shuffle-previous" type="button" disabled>Previous</button>
+        <button id="shuffle-next" type="button" disabled>Next</button>
+      </div>
+      <audio id="shuffle-audio" controls preload="none" aria-label="Shuffle music player"></audio>
+      <p id="shuffle-count" class="music-shuffle-count" aria-live="off"></p>
+    </section>
+    <style>
+      .music-shuffle { margin: 3rem 0 2rem; padding-top: 1.5rem; border-top: 1px solid #d8d8d8; }
+      .music-shuffle h2 { margin: 0 0 .65rem; font-size: 1.5rem; font-weight: normal; }
+      .music-shuffle-description { margin: 0 0 1.2rem; color: #666; font-size: .92rem; line-height: 1.6; }
+      .music-shuffle-track { margin: 0 0 .9rem; min-height: 1.5rem; }
+      .music-shuffle-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1rem; }
+      .music-shuffle-actions button { padding: .55rem .9rem; background: transparent; border: 1px solid #bdbdbd; border-radius: 4px; color: inherit; font: inherit; font-size: .88rem; cursor: pointer; }
+      .music-shuffle-actions button:hover:not(:disabled) { background: #f4f4f4; }
+      .music-shuffle-actions button:focus-visible { outline: 2px solid #555; outline-offset: 2px; }
+      .music-shuffle-actions button:disabled { opacity: .4; cursor: default; }
+      #shuffle-audio { width: 100%; display: block; }
+      .music-shuffle-count { margin: .5rem 0 0; font-size: .83rem; color: #777; }
+    </style>
+    <script>
+      (() => {
+        "use strict";
+        const tracks = [{"title":"Autumn Rain, Blue Night","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/autumn-rain-blue-night.mp3"},{"title":"Autumn Rain, Blue Night (Japanese)","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/autumn-rain-blue-night-ja.mp3"},{"title":"Points, Lines and Planes","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/points-lines-planes.mp3"},{"title":"Fried Food","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/fried-food.mp3"},{"title":"Fried Food (Japanese)","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/fried-food-ja.mp3"},{"title":"Distant Light","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/distant-light.mp3"},{"title":"On the Street","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/on-the-street.mp3"},{"title":"Fingertips","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/fingertips.mp3"},{"title":"Fingertips (Japanese)","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/fingertips-ja.mp3"},{"title":"Shadow","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/shadow.mp3"},{"title":"Shadow (Japanese)","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/shadow-ja.mp3"},{"title":"Gray Notebook","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/gray-notebook.mp3"},{"title":"Stolen Afternoon","src":"https://pub-2a8ea411405e4b74be6fc5619039a730.r2.dev/music/stolen-afternoon.mp3"}];
+        const audio = document.getElementById("shuffle-audio");
+        const title = document.getElementById("shuffle-track");
+        const count = document.getElementById("shuffle-count");
+        const start = document.getElementById("shuffle-start");
+        const previous = document.getElementById("shuffle-previous");
+        const next = document.getElementById("shuffle-next");
+        let queue = [];
+        let history = [];
+        let position = -1;
+
+        function shuffledIndices(exclude) {
+          const result = tracks.map((_, i) => i);
+          for (let i = result.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [result[i], result[j]] = [result[j], result[i]];
+          }
+          if (result.length > 1 && result[0] === exclude) {
+            [result[0], result[1]] = [result[1], result[0]];
+          }
+          return result;
+        }
+
+        function playIndex(index) {
+          const track = tracks[index];
+          audio.src = track.src;
+          title.textContent = track.title;
+          count.textContent = "Recording " + ((position % tracks.length) + 1) + " of " + tracks.length + " in this shuffle cycle";
+          previous.disabled = position <= 0;
+          next.disabled = false;
+          audio.play().catch(() => {
+            count.textContent = "Press play in the audio player to continue.";
+          });
+        }
+
+        function advance() {
+          if (position + 1 < history.length) {
+            position++;
+          } else {
+            if (!queue.length) {
+              queue = shuffledIndices(position >= 0 ? history[position] : -1);
+            }
+            history.push(queue.shift());
+            position = history.length - 1;
+          }
+          playIndex(history[position]);
+        }
+
+        start.addEventListener("click", () => {
+          queue = shuffledIndices(-1);
+          history = [];
+          position = -1;
+          advance();
+        });
+        next.addEventListener("click", advance);
+        previous.addEventListener("click", () => {
+          if (position > 0) {
+            position--;
+            playIndex(history[position]);
+          }
+        });
+        audio.addEventListener("ended", advance);
+      })();
+    </script>
+
     {% include footer.html %}
   </main>
 </body>
