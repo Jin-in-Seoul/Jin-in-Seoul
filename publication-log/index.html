@@ -54,6 +54,15 @@
     .publication-notice { font-size: 17px; line-height: 1.72; }
     .publication-notice p { margin: 0 0 16px; }
 
+    /* Korean log typography is independent of the English display. */
+    #publication-log-ko { word-break: keep-all; overflow-wrap: anywhere; letter-spacing: -0.015em; }
+    #publication-log-ko ul, #publication-log-ko .publication-notice { line-height: 1.85; }
+    #publication-log-ko li { margin-bottom: 12px; }
+    #publication-log-ko em { font-style: normal; }
+    #publication-log-ko .log-ko-work, #publication-log-ko .log-ko-subtitle { font-style: normal; }
+    #publication-log-ko .publication-book-subtitle { line-height: 1.8; }
+    #publication-log-ko h2, #publication-log-ko h3 { word-break: keep-all; }
+
     .publication-log + .site-footer { margin-top: 28px; }
     @media (max-width: 620px) {
       main.shell:has(.publication-log) { padding-bottom: 24px; }
@@ -599,10 +608,10 @@
         <h2>2026년 12월 2일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li><em>말로 해서 들을 사람이면 애당초 하지 않았을 테니, 말할 필요가 없어진 세상</em> — <em>일상의 숨겨진 비용에 대하여</em> 영어·일본어·한국어판 추가</li>
-          <li><em>조용한 아침의 나라</em> — <em>『양반전』에 대하여</em>: 일본어판 추가</li>
-          <li><em>블랙홀에 던진 책</em> — <em>『은하 멸망 사전』의 창작 과정에서</em>: 일본어판 추가</li>
-          <li><em>남은 레고 조각들</em> — <em>앤트로픽의 수학자가 클로드와 함께 리만 가설을 증명했다는 소식을 듣고</em>: 일본어판 추가</li>
+          <li><span class="log-ko-work">『말로 해서 들을 사람이면 애당초 하지 않았을 테니, 말할 필요가 없어진 세상』</span> — <span class="log-ko-subtitle">일상의 숨겨진 비용에 대하여</span> — 영어 · 일본어 · 한국어판 추가</li>
+          <li><span class="log-ko-work">『조용한 아침의 나라』</span> — <span class="log-ko-subtitle">『양반전』에 대하여</span> — 일본어판 추가</li>
+          <li><span class="log-ko-work">『블랙홀에 던진 책』</span> — <span class="log-ko-subtitle">『은하 멸망 사전』의 창작 과정에서</span> — 일본어판 추가</li>
+          <li><span class="log-ko-work">『남은 레고 조각들』</span> — <span class="log-ko-subtitle">앤트로픽의 수학자가 클로드와 함께 리만 가설을 증명했다는 소식을 듣고</span> — 일본어판 추가</li>
         </ul>
         <h3>운영 및 관리</h3>
         <ul>
@@ -610,7 +619,7 @@
         </ul>
         <h3>한국의 옛소설</h3>
         <ul>
-          <li><em>양반전</em> — 작품 해설과 함께 일본어판 추가</li>
+          <li><span class="log-ko-work">『양반전』</span> — 작품 해설과 함께 일본어판 추가</li>
         </ul>
       </section>
 
@@ -622,7 +631,7 @@
         </ul>
         <h3>Gray Note</h3>
         <ul>
-          <li><em>조용한 아침의 나라</em> — <em>『양반전』에 대하여</em> 영어·한국어판 추가</li>
+          <li><span class="log-ko-work">『조용한 아침의 나라』</span> — <span class="log-ko-subtitle">『양반전』에 대하여</span> — 영어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -630,7 +639,7 @@
         <h2>2026년 11월 30일</h2>
         <h3>한국의 옛소설</h3>
         <ul>
-          <li><em>양반전</em> — 박지원 작, 작품 해설과 함께 영어·현대 한국어판 추가</li>
+          <li><span class="log-ko-work">『양반전』</span> — 박지원 작, 작품 해설과 함께 영어 · 현대 한국어판 추가</li>
         </ul>
       </section>
 
@@ -638,7 +647,7 @@
         <h2>2026년 11월 27일</h2>
         <h3>한국의 옛소설</h3>
         <ul>
-          <li><em>토끼전</em> — 1848년 경판본 <em>토생전</em>을 기준으로 영어·현대 한국어판 추가</li>
+          <li><span class="log-ko-work">『토끼전』</span> — 1848년 경판본 <span class="log-ko-work">『토생전』</span>을 기준으로 영어 · 현대 한국어판 추가</li>
         </ul>
         <h3>운영 및 관리</h3>
         <ul>
@@ -650,13 +659,13 @@
         <h2>2026년 11월 25일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li><em>블랙홀에 던진 책</em> — <em>『은하 멸망 사전』의 창작 과정에서</em> 영어·한국어판 추가</li>
+          <li><span class="log-ko-work">『블랙홀에 던진 책』</span> — <span class="log-ko-subtitle">『은하 멸망 사전』의 창작 과정에서</span> — 영어 · 한국어판 추가</li>
         </ul>
 
         <h3>한국의 옛소설</h3>
         <ul>
           <li>한국의 옛소설을 소개하는 새 섹션 추가</li>
-          <li><em>전우치전</em> — 1847년 경판 37장본을 기준으로 영어·현대 한국어판 추가</li>
+          <li><span class="log-ko-work">『전우치전』</span> — 1847년 경판 37장본을 기준으로 영어 · 현대 한국어판 추가</li>
         </ul>
       </section>
 
@@ -664,7 +673,7 @@
         <h2>2026년 11월 24일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li><em>남은 레고 조각들</em> — <em>앤트로픽의 수학자가 클로드와 함께 리만 가설을 증명했다는 소식을 듣고</em> 영어·한국어판 추가</li>
+          <li><span class="log-ko-work">『남은 레고 조각들』</span> — <span class="log-ko-subtitle">앤트로픽의 수학자가 클로드와 함께 리만 가설을 증명했다는 소식을 듣고</span> — 영어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -672,21 +681,21 @@
         <h2>2026년 11월 24일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li><em>Callas à Paris</em> — 영어·일본어·프랑스어·한국어 다국어 사진 일기를 한 페이지에 공개</li>
+          <li><span class="log-ko-work">Callas à Paris</span> — 영어 · 일본어 · 프랑스어 · 한국어 다국어 사진 일기를 한 페이지에 공개</li>
         </ul>
       </section>
 
       <section>
         <h2>2026년 11월 18일</h2>
-        <h3><em>엘리안 모르의 마지막 무자비</em><span class="publication-book-subtitle"><em>은하 멸망 사전</em> 10권 연작 중 제2권</span></h3>
-        <ul><li>제1부 — <em>#난방</em> 영어·한국어판 추가</li></ul>
+        <h3><span class="log-ko-work">『엘리안 모르의 마지막 무자비』</span><span class="publication-book-subtitle"><span class="log-ko-work">『은하 멸망 사전』</span> 10권 연작 중 제2권</span></h3>
+        <ul><li>제1부 — <span class="log-ko-work">#난방</span> — 영어 · 한국어판 추가</li></ul>
       </section>
 
       <section>
         <h2>2026년 11월 16일</h2>
-        <h3><em>엘리안 모르의 마지막 무자비</em><span class="publication-book-subtitle"><em>은하 멸망 사전</em> 10권 연작 중 제2권</span></h3>
+        <h3><span class="log-ko-work">『엘리안 모르의 마지막 무자비』</span><span class="publication-book-subtitle"><span class="log-ko-work">『은하 멸망 사전』</span> 10권 연작 중 제2권</span></h3>
         <ul>
-          <li>제1부 — <em>#함장</em> 영어·한국어판 추가</li>
+          <li>제1부 — <span class="log-ko-work">#함장</span> — 영어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -694,7 +703,7 @@
         <h2>2026년 11월 11일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li><em>물질과 반물질, 그리고 두 개의 우주</em> — <em>우주의 대칭성과 《테넷》의 시간 역행에 관한 가설</em>. 일본어·프랑스어판 추가</li>
+          <li><span class="log-ko-work">『물질과 반물질, 그리고 두 개의 우주』</span> — <span class="log-ko-subtitle">우주의 대칭성과 《테넷》의 시간 역행에 관한 가설</span> — 일본어 · 프랑스어판 추가</li>
         </ul>
       </section>
 
@@ -702,8 +711,8 @@
         <h2>2026년 11월 10일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li><em>AI 시대의 거짓말쟁이 역설</em> 영어·일본어·프랑스어·한국어판 추가</li>
-          <li><em>물질과 반물질, 그리고 두 개의 우주</em> — <em>우주의 대칭성과 《테넷》의 시간 역행에 관한 가설</em>. 영어·한국어판 추가</li>
+          <li><span class="log-ko-work">AI 시대의 거짓말쟁이 역설</span> — 영어 · 일본어 · 프랑스어 · 한국어판 추가</li>
+          <li><span class="log-ko-work">『물질과 반물질, 그리고 두 개의 우주』</span> — <span class="log-ko-subtitle">우주의 대칭성과 《테넷》의 시간 역행에 관한 가설</span> — 영어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -711,11 +720,11 @@
         <h2>2026년 11월 8일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li><em>우주는 정말 별들로 가득한가</em> — <em>2026년 미국 중간선거를 보고 나서</em>. 영어·일본어·프랑스어·한국어판 추가</li>
-          <li><em>조너선 스위프트의 《하인들에게 주는 지침》에서 착안한 세 편의 실용적인 업무 지침</em>. 영어·일본어·프랑스어·한국어판 추가</li>
-          <li><em>사고실험 노트 — 26개의 질문과 답변의 기록</em> — <em>은하 멸망 사전</em>의 보충 자료로 일본어·프랑스어판 추가</li>
-          <li><em>블랙홀을 90도 돌렸을 때</em> — <em>은하 멸망 사전</em>의 보충 자료로 일본어·프랑스어판 추가</li>
-          <li><em>전자는 어디로 갔을까</em> — <em>은하 멸망 사전</em>의 보충 자료로 일본어·프랑스어판 추가</li>
+          <li><span class="log-ko-work">『우주는 정말 별들로 가득한가』</span> — <span class="log-ko-subtitle">2026년 미국 중간선거를 보고 나서</span> — 영어 · 일본어 · 프랑스어 · 한국어판 추가</li>
+          <li><span class="log-ko-work">『조너선 스위프트의 《하인들에게 주는 지침》에서 착안한 세 편의 실용적인 업무 지침』</span> — 영어 · 일본어 · 프랑스어 · 한국어판 추가</li>
+          <li><span class="log-ko-work">『사고실험 노트』</span> — <span class="log-ko-subtitle">26개의 질문과 답변의 기록</span> — <span class="log-ko-work">『은하 멸망 사전』</span>의 보충 자료로 일본어 · 프랑스어판 추가</li>
+          <li><span class="log-ko-work">『블랙홀을 90도 돌렸을 때』</span> — <span class="log-ko-work">『은하 멸망 사전』</span>의 보충 자료로 일본어 · 프랑스어판 추가</li>
+          <li><span class="log-ko-work">『전자는 어디로 갔을까』</span> — <span class="log-ko-work">『은하 멸망 사전』</span>의 보충 자료로 일본어 · 프랑스어판 추가</li>
         </ul>
       </section>
 
@@ -723,7 +732,7 @@
         <h2>2026년 11월 7일</h2>
         <h3>하이쿠</h3>
         <ul>
-          <li><em>無重力の秋 — Weightless Autumn</em> 영어·프랑스어·일본어·한국어판 추가</li>
+          <li><span class="log-ko-work">無重力の秋 — Weightless Autumn</span> — 영어 · 프랑스어 · 일본어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -731,8 +740,8 @@
         <h2>2026년 11월 4일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li>영어판 — <em>블랙홀을 90도 돌렸을 때</em>를 <em>은하 멸망 사전</em>의 보충 자료로 추가</li>
-          <li><em>전자는 어디로 갔을까</em>를 <em>은하 멸망 사전</em>의 보충 자료로 영어·한국어판 추가</li>
+          <li>영어판 — <span class="log-ko-work">『블랙홀을 90도 돌렸을 때』</span>를 <span class="log-ko-work">『은하 멸망 사전』</span>의 보충 자료로 추가</li>
+          <li><span class="log-ko-work">『전자는 어디로 갔을까』</span>를 <span class="log-ko-work">『은하 멸망 사전』</span>의 보충 자료로 영어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -740,11 +749,11 @@
         <h2>2026년 11월 3일</h2>
         <h3>Gray Note</h3>
         <ul>
-          <li>한국어판 — <em>블랙홀을 90도 돌렸을 때</em>를 <em>은하 멸망 사전</em>의 보충 자료로 추가</li>
+          <li>한국어판 — <span class="log-ko-work">『블랙홀을 90도 돌렸을 때』</span>를 <span class="log-ko-work">『은하 멸망 사전』</span>의 보충 자료로 추가</li>
         </ul>
         <h3>하이쿠</h3>
         <ul>
-          <li><em>私たちの敵 — Our Enemy</em> 영어·프랑스어·일본어·한국어판 추가</li>
+          <li><span class="log-ko-work">私たちの敵 — Our Enemy</span> — 영어 · 프랑스어 · 일본어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -758,7 +767,7 @@
 
         <h3>Gray Note</h3>
         <ul>
-          <li><em>사고실험 노트 — 26개의 질문과 답변의 기록</em>을 <em>은하 멸망 사전</em>의 보충 자료로 영어·한국어판 추가</li>
+          <li><span class="log-ko-work">『사고실험 노트』</span> — <span class="log-ko-subtitle">26개의 질문과 답변의 기록</span>을 <span class="log-ko-work">『은하 멸망 사전』</span>의 보충 자료로 영어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -772,15 +781,15 @@
         
         <h3>형의 인생</h3>
         <ul>
-          <li>일본어·프랑스어판 추가</li>
+          <li>일본어 · 프랑스어판 추가</li>
         </ul>
         <h3>시간강사 K의 007가방</h3>
         <ul>
-          <li>일본어·프랑스어판 추가</li>
+          <li>일본어 · 프랑스어판 추가</li>
         </ul>
         <h3>여진</h3>
         <ul>
-          <li>일본어·프랑스어판 추가</li>
+          <li>일본어 · 프랑스어판 추가</li>
         </ul>
       </section>
 
@@ -788,15 +797,15 @@
         <h2>2026년 10월 27일</h2>
         <h3>은하 멸망 사전 — 10권의 문학 연작</h3>
         <ul>
-          <li><em>은하 멸망 사전</em>은 10권의 문학 연작으로 기획되었다. 첫 여섯 권의 제목과 핵심 구상은 이미 마련되었으며, 연작의 집필이 진행 중이다.</li>
+          <li><span class="log-ko-work">『은하 멸망 사전』</span>은 10권의 문학 연작으로 기획되었다. 첫 여섯 권의 제목과 핵심 구상은 이미 마련되었으며, 연작의 집필이 진행 중이다.</li>
           <li>계획된 작품:
             <ul>
-              <li>제1권 — <em>은하 멸망 사전</em></li>
-              <li>제2권 — <em>엘리안 모르의 마지막 무자비</em></li>
-              <li>제3권 — <em>느린 배</em></li>
-              <li>제4권 — <em>The People of Bad Sleep</em></li>
-              <li>제5권 — <em>The Enemy Is War Itself</em></li>
-              <li>제6권 — <em>My Name Is Lucy</em></li>
+              <li>제1권 — <span class="log-ko-work">『은하 멸망 사전』</span></li>
+              <li>제2권 — <span class="log-ko-work">『엘리안 모르의 마지막 무자비』</span></li>
+              <li>제3권 — <span class="log-ko-work">『느린 배』</span></li>
+              <li>제4권 — <span class="log-ko-work">The People of Bad Sleep</span></li>
+              <li>제5권 — <span class="log-ko-work">The Enemy Is War Itself</span></li>
+              <li>제6권 — <span class="log-ko-work">My Name Is Lucy</span></li>
               <li>제7–10권 — 제목 미공개</li>
             </ul>
           </li>
@@ -807,7 +816,7 @@
         <h2>2026년 10월 25일</h2>
         <h3>은하 멸망 사전</h3>
         <ul>
-          <li>영어판 — 제4부 4–12장, 제5부 1–7장, 부록 — <em>은하에서 길 잃은 자를 위한 색인</em> 추가</li>
+          <li>영어판 — 제4부 4–12장, 제5부 1–7장, 부록 — <span class="log-ko-work">『은하에서 길 잃은 자를 위한 색인』</span> — 추가</li>
         </ul>
       </section>
 
@@ -831,7 +840,7 @@
         <h2>2026년 10월 19일</h2>
         <h3>음악</h3>
         <ul>
-          <li>일본어 버전 — <em>Autumn Rain, Blue Night — 秋雨、青い夜</em>, <em>Fingertips — 指先</em>, <em>Fried Food — 揚げ物</em>, <em>Shadow — 影</em> 추가</li>
+          <li>일본어 버전 — <span class="log-ko-work">Autumn Rain, Blue Night — 秋雨、青い夜</span>, <span class="log-ko-work">Fingertips — 指先</span>, <span class="log-ko-work">Fried Food — 揚げ物</span>, <span class="log-ko-work">Shadow — 影</span> — 추가</li>
         </ul>
       </section>
 
@@ -839,7 +848,7 @@
         <h2>2026년 10월 18일</h2>
         <h3>음악</h3>
         <ul>
-          <li><em>Autumn Rain, Blue Night — 가을비 푸른밤</em> 추가</li>
+          <li><span class="log-ko-work">Autumn Rain, Blue Night — 가을비 푸른밤</span> — 추가</li>
         </ul>
       </section>
 
@@ -847,7 +856,7 @@
         <h2>2026년 10월 16일</h2>
         <h3>하이쿠</h3>
         <ul>
-          <li><em>来るはずの秋 — The Promised Autumn</em> 추가</li>
+          <li><span class="log-ko-work">来るはずの秋 — The Promised Autumn</span> — 추가</li>
         </ul>
       </section>
 
@@ -855,7 +864,7 @@
         <h2>2026년 10월 15일</h2>
         <h3>은하 멸망 사전</h3>
         <ul>
-          <li>한국어판 — 부록 — <em>은하에서 길 잃은 자를 위한 색인</em> 추가</li>
+          <li>한국어판 — 부록 — <span class="log-ko-work">『은하에서 길 잃은 자를 위한 색인』</span> — 추가</li>
         </ul>
       </section>
 
@@ -872,7 +881,7 @@
         <h2>2026년 10월 13일</h2>
         <h3>음악</h3>
         <ul>
-          <li><em>Points, Lines and Planes — 점과 선과 면</em> 추가</li>
+          <li><span class="log-ko-work">Points, Lines and Planes — 점과 선과 면</span> — 추가</li>
         </ul>
       </section>
 
@@ -884,7 +893,7 @@
         </ul>
         <h3>음악</h3>
         <ul>
-          <li><em>Fried Food — 튀김</em> 추가</li>
+          <li><span class="log-ko-work">Fried Food — 튀김</span> — 추가</li>
         </ul>
       </section>
 
@@ -903,7 +912,7 @@
 
         <h3>사이트 갱신 — 전체 본문 검색 기능 추가</h3>
         <ul>
-          <li>Jin-in-Seoul에 공개된 작품 전체를 대상으로 다국어 검색 기능을 제공한다. 독자는 영어·일본어·프랑스어·한국어로 제목과 본문을 검색할 수 있다. 아카이브 검색</li>
+          <li>Jin-in-Seoul에 공개된 작품 전체를 대상으로 다국어 검색 기능을 제공한다. 독자는 영어 · 일본어 · 프랑스어 · 한국어로 제목과 본문을 검색할 수 있다. 아카이브 검색</li>
         </ul>
       </section>
 
@@ -929,12 +938,12 @@
 
         <h3>코코와 인형 친구들</h3>
         <ul>
-          <li>영어·일본어·한국어판 추가</li>
+          <li>영어 · 일본어 · 한국어판 추가</li>
         </ul>
 
         <h3>여진</h3>
         <ul>
-          <li>영어·한국어판 추가</li>
+          <li>영어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -942,17 +951,17 @@
         <h2>2026년 10월 6일</h2>
         <h3>형의 인생</h3>
         <ul>
-          <li>영어·한국어판 추가</li>
+          <li>영어 · 한국어판 추가</li>
         </ul>
 
         <h3>시간강사 K의 007가방</h3>
         <ul>
-          <li>영어·한국어판 추가</li>
+          <li>영어 · 한국어판 추가</li>
         </ul>
 
         <h3>하이쿠</h3>
         <ul>
-          <li><em>落ち葉の道 — Leaf-Strewn Road</em> 추가</li>
+          <li><span class="log-ko-work">落ち葉の道 — Leaf-Strewn Road</span> — 추가</li>
         </ul>
 
       </section>
@@ -961,7 +970,7 @@
         <h2>2026년 10월 5일</h2>
         <h3>책이 왕초야</h3>
         <ul>
-          <li>영어·일본어·프랑스어·한국어판 추가</li>
+          <li>영어 · 일본어 · 프랑스어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -969,7 +978,7 @@
         <h2>2026년 10월 4일</h2>
         <h3>은하 멸망 사전</h3>
         <ul>
-          <li>제2부 — 영어·한국어 무료 PDF 및 EPUB 판본 추가</li>
+          <li>제2부 — 영어 · 한국어 무료 PDF 및 EPUB 판본 추가</li>
           <li>일본어판 — 제1부 5–9장 추가</li>
           <li>제1부 — 일본어 무료 PDF 및 EPUB 판본 추가</li>
         </ul>
@@ -990,7 +999,7 @@
 
         <h3>하이쿠</h3>
         <ul>
-          <li><em>秋の仕事場 — Autumn Studio</em> 추가</li>
+          <li><span class="log-ko-work">秋の仕事場 — Autumn Studio</span> — 추가</li>
         </ul>
       </section>
 
@@ -1003,12 +1012,12 @@
 
         <h3>하이쿠</h3>
         <ul>
-          <li><em>トマトスープ — Tomato Soup</em>, <em>左腕の痛み — The Left Arm</em>, <em>タイレノール神 — Tylenol God</em>, <em>秋の一万歩 — Ten Thousand Steps in Autumn</em> 추가</li>
+          <li><span class="log-ko-work">トマトスープ — Tomato Soup</span>, <span class="log-ko-work">左腕の痛み — The Left Arm</span>, <span class="log-ko-work">タイレノール神 — Tylenol God</span>, <span class="log-ko-work">秋の一万歩 — Ten Thousand Steps in Autumn</span> — 추가</li>
         </ul>
 
         <h3>음악</h3>
         <ul>
-          <li><em>Distant Light — 멀리 있는 빛</em> 추가</li>
+          <li><span class="log-ko-work">Distant Light — 멀리 있는 빛</span> — 추가</li>
         </ul>
       </section>
 
@@ -1018,21 +1027,21 @@
 
         <h3>단편소설</h3>
         <ul>
-          <li>일본어판 — <em>오후만 있던 일요일</em>, <em>마리화나</em>, <em>훔친 오후</em>, <em>논리학의 기초</em> 추가</li>
+          <li>일본어판 — <span class="log-ko-work">『오후만 있던 일요일』</span>, <span class="log-ko-work">『마리화나』</span>, <span class="log-ko-work">『훔친 오후』</span>, <span class="log-ko-work">『논리학의 기초』</span> — 추가</li>
         </ul>
 
         <h3>음악</h3>
         <ul>
-          <li><em>Stolen Afternoon — 훔친 오후</em> 추가</li>
-          <li><em>Gray Notebook — 회색 노트</em> 추가</li>
-          <li><em>Shadow — 그림자</em> 추가</li>
-          <li><em>Fingertips — 손끝</em> 추가</li>
-          <li><em>On the Street — 거리에서</em> 추가</li>
+          <li><span class="log-ko-work">Stolen Afternoon — 훔친 오후</span> — 추가</li>
+          <li><span class="log-ko-work">Gray Notebook — 회색 노트</span> — 추가</li>
+          <li><span class="log-ko-work">Shadow — 그림자</span> — 추가</li>
+          <li><span class="log-ko-work">Fingertips — 손끝</span> — 추가</li>
+          <li><span class="log-ko-work">On the Street — 거리에서</span> — 추가</li>
         </ul>
 
         <h3>Gray Note</h3>
         <ul>
-          <li><em>2026년 봄에서 여름까지 — 서울에서 살기</em> — 사진 에세이 추가</li>
+          <li><span class="log-ko-work">2026년 봄에서 여름까지 — 서울에서 살기</span> — 사진 에세이 추가</li>
         </ul>
       </section>
 
@@ -1045,17 +1054,17 @@
 
         <h3>허수아비 거리</h3>
         <ul>
-          <li>1–4장 영어·일본어·프랑스어·한국어판 추가</li>
+          <li>1–4장 영어 · 일본어 · 프랑스어 · 한국어판 추가</li>
         </ul>
 
         <h3>Sweater</h3>
         <ul>
-          <li>영어·프랑스어 무료 PDF 및 EPUB 판본 추가</li>
+          <li>영어 · 프랑스어 무료 PDF 및 EPUB 판본 추가</li>
         </ul>
 
         <h3>Gray Note</h3>
         <ul>
-          <li><em>촛불 하나에서 시작된 은하</em> 영어·일본어·프랑스어·한국어판 추가</li>
+          <li><span class="log-ko-work">『촛불 하나에서 시작된 은하』</span> — 영어 · 일본어 · 프랑스어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -1069,12 +1078,12 @@
         <h3>은하 멸망 사전</h3>
         <ul>
           <li>영어판 — 제2부 5–6장 추가</li>
-          <li>제1부 — 영어·한국어 무료 PDF 및 EPUB 판본 추가</li>
+          <li>제1부 — 영어 · 한국어 무료 PDF 및 EPUB 판본 추가</li>
         </ul>
 
         <h3>Gray Note</h3>
         <ul>
-          <li><em>번역 원칙</em> 영어·일본어·프랑스어·한국어판 추가</li>
+          <li><span class="log-ko-work">『번역 원칙』</span> — 영어 · 일본어 · 프랑스어 · 한국어판 추가</li>
         </ul>
       </section>
 
@@ -1100,17 +1109,17 @@
 
         <h3>은하 멸망 사전</h3>
         <ul>
-          <li>제1부 1–4장 영어·프랑스어·한국어판 추가</li>
+          <li>제1부 1–4장 영어 · 프랑스어 · 한국어판 추가</li>
         </ul>
 
         <h3>Sweater</h3>
         <ul>
-          <li>영어·프랑스어판 추가</li>
+          <li>영어 · 프랑스어판 추가</li>
         </ul>
 
         <h3>단편소설</h3>
         <ul>
-          <li><em>오후만 있던 일요일</em>, <em>마리화나</em>, <em>훔친 오후</em>, <em>논리학의 기초</em> 영어·프랑스어·한국어판 추가</li>
+          <li><span class="log-ko-work">『오후만 있던 일요일』</span>, <span class="log-ko-work">『마리화나』</span>, <span class="log-ko-work">『훔친 오후』</span>, <span class="log-ko-work">『논리학의 기초』</span> — 영어 · 프랑스어 · 한국어판 추가</li>
         </ul>
       </section>
 
